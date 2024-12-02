@@ -1,4 +1,4 @@
-Bienvenido a la wiki de gazpacho-hub
+
 
 # Integrantes
 
