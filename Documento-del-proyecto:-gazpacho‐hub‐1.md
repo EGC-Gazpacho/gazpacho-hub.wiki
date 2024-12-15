@@ -11,7 +11,7 @@ Ramírez Lara, Iván
 ## Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |     Work Item     |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
-| Abouri, Mohamed  | HH    | 32      |  987  |  ZZ  |   6  | **11-Advanced Filtering:** Opciones avanzadas de búsqueda de Datasets|
+| Abouri, Mohamed  | HH    | 32      |  1235  |  ZZ  |   6  | **11-Advanced Filtering:** Opciones avanzadas de búsqueda de Datasets|
 | Cabello Ranea, Rafael  | HH    | 33     |  16909  |  ZZ  |   18   | **9-Create Communities:** Crear, unirse y ver comunidades de usuarios |
 | Calderón Rodríguez, Francisco Javier | 39    | 91    |   1803    | 14   |   2   | **31-Rate Datasets:** Puntuar Datasets y ver la puntuación |
 | González Lucena, Juan Antonio  | 20    | 15      | 602  | 9   |   2   | **41-View User Profile:** Ver datasets subidos por los usuarios |
