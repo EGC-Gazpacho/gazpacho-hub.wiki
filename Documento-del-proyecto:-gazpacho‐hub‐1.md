@@ -13,10 +13,10 @@ Ramírez Lara, Iván
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
 | Abouri, Mohamed  | HH    | 32      |  987  |  ZZ  |   6  | **11-Advanced Filtering:** Opciones avanzadas de búsqueda de Datasets|
 | Cabello Ranea, Rafael  | HH    | 33     |  16909  |  ZZ  |   18   | **9-Create Communities:** Crear, unirse y ver comunidades de usuarios |
-| Calderón Rodríguez, Francisco Javier | 39    |   1803    |   | ZZ   |   2   | **31-Rate Datasets:** Puntuar Datasets y ver la puntuación |
+| Calderón Rodríguez, Francisco Javier | HH    | 39    |   1803    | ZZ   |   2   | **31-Rate Datasets:** Puntuar Datasets y ver la puntuación |
 | González Lucena, Juan Antonio  | HH    | 15      | 602  | ZZ   |   2   | **41-View User Profile:** Ver datasets subidos por los usuarios |
 | Ramírez Lara, Iván  | HH    | 32      | 1235  | ZZ   | 7     | **29-Download In different Formats:** Descargar cada Dataset en diferentes formatos  |
-| TOTAL              | tHH   | tXX     | tYY | tZZ  | tII    | N/A |
+| TOTAL              | tHH   |   203   | 21536 | tZZ  |   35  | N/A |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
