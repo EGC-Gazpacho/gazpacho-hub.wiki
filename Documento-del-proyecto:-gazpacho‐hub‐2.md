@@ -11,12 +11,12 @@ Romero Sánchez, Rúben
 ## Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |     Work Item     |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
-| Borrego Angulo, Hugo  | HH    | XX      | YY  | ZZ   | II     | Descripción breve |
-| Duque Colete, Rafael  | HH    | XX      | YY  | ZZ   | II     | Descripción breve |
-| Martínez Reviriego, Andrés | HH    | XX      | YY  | ZZ   | II     | Descripción breve |
-| Rodríguez Reina, Javier  | HH    | XX      | YY  | ZZ   | II     | Descripción breve |
-| Romero Sánchez, Rúben  | HH    | XX      | YY  | ZZ   | II     | Descripción breve |
-| TOTAL              | tHH   | tXX     | tYY | tZZ  | tII    | Descripción breve |
+| Borrego Angulo, Hugo  | HH    | XX      | YY  | ZZ   | II     | **24-Download all datasets:** crear botón para descargar todos los datasets del respositorio|
+| Duque Colete, Rafael  | HH    | XX      | YY  | ZZ   | II     | **5-Select backup database:** realizar backup del dataset a github |
+| Martínez Reviriego, Andrés | HH    | XX      | YY  | ZZ   | II     | **14-Search queries:** explorar modelos y poder descargarlos |
+| Rodríguez Reina, Javier  | HH    | XX      | YY  | ZZ   | II     | **34-Dashboard:** mostrar estadísticas de datasets y usuarios |
+| Romero Sánchez, Rúben  | HH    | XX      | YY  | ZZ   | II     | **38-Remember my password:** restablecer la contraseña del usuario  |
+| TOTAL              | tHH   | tXX     | tYY | tZZ  | tII    | N/A |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
