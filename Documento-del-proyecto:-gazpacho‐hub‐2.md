@@ -57,15 +57,15 @@ Cada repositorio tiene un módulo específico en UVLHub que gestiona la comunica
 
 ### Arquitectura de UVLHUB
 
-|        Componente       |                                                                                                Descripción                                                                                               |   |   |   |   |   |
-|:-----------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|---|---|---|---|---|
+|        Componente       |                                                                                                Descripción                                                                                               |
+|:-----------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Web Browser             | Interfaz con la que interactúa el usuario final. Permite acceder a la aplicación a través de un navegador web.                                                                                           |   |   |   |   |   |
-| Web Application (Flask) | Aplicación principal desarrollada con Flask, un framework ligero de Python. Actúa como el núcleo del sistema, gestionando la lógica, las solicitudes del usuario y la interacción con otros componentes. |   |   |   |   |   |
-| REST API                | Interfaz que permite la comunicación de la aplicación con sistemas externos y módulos específicos. Facilita el intercambio de datos entre componentes.                                                   |   |   |   |   |   |
-| Local Storage           | Sistema de almacenamiento local donde se guardan datos específicos, como configuraciones o archivos temporales.                                                                                          |   |   |   |   |   |
-| APP DATA (MariaDB)      | Base de datos MariaDB donde se almacenan los datos principales de la aplicación, como información de usuarios, registros y otros datos críticos.                                                         |   |   |   |   |   |
-| UVL Models              | Repositorio local de modelos UVL (archivos .uvl) que son gestionados por la aplicación. Permite el almacenamiento y recuperación de estos modelos.                                                       |   |   |   |   |   |
-| Open Science (Zenodo)   | Plataforma de almacenamiento externo conectada a través de una API REST. Permite subir y recuperar datos científicos en el repositorio Zenodo.                                                           |   |   |   |   |   |
+| Web Application (Flask) | Aplicación principal desarrollada con Flask, un framework ligero de Python. Actúa como el núcleo del sistema, gestionando la lógica, las solicitudes del usuario y la interacción con otros componentes. |
+| REST API                | Interfaz que permite la comunicación de la aplicación con sistemas externos y módulos específicos. Facilita el intercambio de datos entre componentes.                                                   |   
+| Local Storage           | Sistema de almacenamiento local donde se guardan datos específicos, como configuraciones o archivos temporales.                                                                                          |
+| APP DATA (MariaDB)      | Base de datos MariaDB donde se almacenan los datos principales de la aplicación, como información de usuarios, registros y otros datos críticos.                                                         |
+| UVL Models              | Repositorio local de modelos UVL (archivos .uvl) que son gestionados por la aplicación. Permite el almacenamiento y recuperación de estos modelos.                                                       |
+| Open Science (Zenodo)   | Plataforma de almacenamiento externo conectada a través de una API REST. Permite subir y recuperar datos científicos en el repositorio Zenodo.                                                           |
 | AAFM (Flamapy)          | Integración con Flamapy, una herramienta externa utilizada para modelado de AAFM (Analytical Aspect Feature Models). Se accede a través de una API REST.                                                 |   |   |   |   |   |
 
 ### Cambios en el proyecto
