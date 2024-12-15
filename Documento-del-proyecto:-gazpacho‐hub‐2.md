@@ -380,4 +380,69 @@ El sistema interactúa con los siguientes subsistemas:
 * Codacy: Servicio externo para análisis y reporte de la calidad del código.
 La configuración del entorno, la automatización con CI/CD y el uso de herramientas modernas como Docker y Vagrant aseguran que el sistema sea escalable, fácil de instalar y mantener. La documentación clara y los procesos definidos facilitan la incorporación de nuevos desarrolladores y la expansión del proyecto.
 
+## Ejercicio de propuesta de cambio
 
+A continuación, se presenta un ejercicio práctico que ilustra el proceso completo para implementar un cambio en un proyecto. Este ejercicio está orientado a mostrar cómo gestionar la evolución del proyecto y la configuración del código utilizando herramientas y comandos específicos.
+
+### Cambio propuesto
+
+Modificar una gráfica de tipo donut en el dashboard del proyecto por una gráfica de tipo tarta.
+
+### Proceso detallado
+
+1.  **Evaluación del impacto del cambio**
+
+    Se analiza si el cambio tiene un impacto alto o bajo en el sistema. Esto incluye determinar si afecta a otras funcionalidades, si hay dependencias en el código o si requiere modificaciones adicionales.
+
+2.  **Creación de un issue**
+
+    Crear un issue en el tablero del proyecto para registrar el cambio propuesto.
+    Asignar una prioridad, describir claramente los pasos necesarios y asignar responsables para la tarea.
+
+3.  **Sincronización del repositorio**
+
+    Actualizar la copia local del repositorio con la última versión del código.
+    Accedemos a la rama para trabajar en el cambio.
+
+4.  **Modificación del código**
+
+    Realizar el cambio necesario en el código para sustituir la gráfica de tipo donut por una gráfica de tipo tarta.
+    Actualizar cualquier configuración, plantilla o script necesario para reflejar el cambio.
+
+5.  **Preparar los cambios para ser enviados al repositorio remoto**
+
+    Agregar los archivos modificados al staging area.
+    Hacer un commit describiendo brevemente el cambio:
+
+6. **Enviar los cambios al repositorio remoto**
+
+    Subir los cambios a la rama remota correspondiente:
+
+7. **Creación de Pull Request (PR)**
+
+    Crear una Pull Request desde feature/49-dashboard hacia develop en el repositorio remoto.
+
+8.  **Verificación en CI/CD**
+
+    Validar que los pipelines de CI/CD pasan correctamente. Este paso garantiza que el cambio no rompe ninguna funcionalidad existente.
+
+9.  **Revisión del código**
+
+    Revisar la Pull Request, comentar y aprobar si es necesario.
+
+10. **Integración en la rama principal de desarrollo**
+
+    Una vez aprobada la Pull Request, se realiza el merge hacia la rama develop.
+
+11. **Preparación para producción**
+
+    Crear una nueva Pull Request desde develop hacia main.
+    Verificar que los pipelines de CI/CD siguen pasando correctamente.
+
+12. **Despliegue**
+     
+    Una vez aprobada la Pull Request hacia main, se despliega el cambio en el entorno de producción, verificando que el dashboard muestra correctamente la gráfica de tipo tarta.
+
+13. **Cerrar el issue**
+
+    Una vez confirmado el despliegue exitoso, mover la tarea a la columna Done en el tablero del proyecto.
