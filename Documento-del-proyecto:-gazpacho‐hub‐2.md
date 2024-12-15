@@ -469,19 +469,11 @@ Aunque la implementación de nuestro Work Items cubre los objetivos planteados, 
 - Incorporar filtros adicionales en la funcionalidad de búsqueda, como el tamaño del archivo, la fecha de creación o etiquetas personalizadas, mejorando la experiencia del usuario.  
 - Optimizar la búsqueda mediante el uso de índices más avanzados.  
 
-#### 2. Seguridad y privacidad  
-- Mejorar la autenticación y autorización de los usuarios. 
-- Garantizar la privacidad de los datos de los usuarios mediante políticas más estrictas de almacenamiento y manejo de información.  
-
-#### 3. Mejoras en el rendimiento  
-- Optimizar el tiempo de respuesta del sistema para consultas frecuentes.  
-- Evaluar y escalar la infraestructura del servidor para soportar un mayor volumen de usuarios concurrentes.  
-
-#### 4. Documentación y usabilidad  
+#### 3. Documentación y usabilidad  
 - Mejorar la documentación técnica y de usuario para facilitar la adopción del sistema por parte de nuevos desarrolladores y usuarios.  
 - Realizar estudios de usabilidad para identificar áreas de mejora en la interfaz gráfica.  
 
-#### 5. Integración con nuevas herramientas  
+#### 4. Integración con nuevas herramientas  
 - Extender la compatibilidad del sistema con otros formatos de modelado de características.  
 - Explorar integraciones con herramientas populares en el ámbito de la ciencia abierta y el análisis de datos.  
 
