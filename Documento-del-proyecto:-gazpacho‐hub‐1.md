@@ -16,7 +16,7 @@ Ramírez Lara, Iván
 | Calderón Rodríguez, Francisco Javier | 39    | 91    |   1803    | 14   |   2   | **31-Rate Datasets:** Puntuar Datasets y ver la puntuación |
 | González Lucena, Juan Antonio  | 20    | 15      | 602  | 9   |   2   | **41-View User Profile:** Ver datasets subidos por los usuarios |
 | Ramírez Lara, Iván  | 32,80    | 32      | 1235  | 11   | 7     | **29-Download In different Formats:** Descargar cada Dataset en diferentes formatos  |
-| TOTAL              | 59   |   203   | 21536 | 24  |   35  | N/A |
+| TOTAL              | 91,80   |   203   | 21536 | 24  |   35  | N/A |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
