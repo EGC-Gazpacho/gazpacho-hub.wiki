@@ -7,7 +7,7 @@ Borrego Angulo, Hugo
 Duque Colete, Rafael  
 Martínez Reviriego, Andrés  
 Rodríguez Reina, Javier  
-Romero Sánchez, Rúben
+Romero Sánchez, Rubén
 ## Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |     Work Item     |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
@@ -15,7 +15,7 @@ Romero Sánchez, Rúben
 | Duque Colete, Rafael  | HH    | 120     | 6376  | 43   | 9     | **5-Select backup database:** realizar backup del dataset a github |
 | Martínez Reviriego, Andrés | HH    | 43      | 3,150  | ZZ   | 5     | **14-Search queries:** explorar modelos y poder descargarlos |
 | Rodríguez Reina, Javier  | HH    | 51      | 3041  | ZZ   | 7     | **34-Dashboard:** mostrar estadísticas de datasets y usuarios |
-| Romero Sánchez, Rúben  | HH    | 12      | 667  | ZZ   | 4     | **38-Remember my password:** restablecer la contraseña del usuario  |
+| Romero Sánchez, Rubén  | HH    | 12      | 667  | ZZ   | 4     | **38-Remember my password:** restablecer la contraseña del usuario  |
 | TOTAL              | tHH   | tXX     | tYY | tZZ  | tII    | N/A |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
@@ -304,3 +304,80 @@ Despliegue en Producción:
 Los cambios en main activan un workflow de entrega continua, implementando el repositorio actualizado en producción.
 
 Se verifica en el entorno de producción que el workflow redundante ya no esté presente y que el sistema funcione correctamente.
+
+
+
+## Entorno de desarrollo 
+
+En el desarrollo de proyectos de software modernos, es crucial adoptar un enfoque estructurado y ágil que garantice no solo la calidad del producto final, sino también la eficiencia en el proceso de desarrollo y la facilidad para mantener y escalar el sistema. Este enfoque debe incluir una correcta configuración de entornos de desarrollo, una gestión adecuada de versiones y una integración y despliegue continuo (CI/CD) bien definida. En nuestro proyecto de gestión de alquileres de pisos, hemos implementado estas prácticas y herramientas para asegurar una alta disponibilidad, rendimiento y consistencia en todas las fases del ciclo de vida del desarrollo, desde el código inicial hasta el despliegue final en producción.
+
+Para alcanzar estos objetivos, hemos utilizado tecnologías modernas que permiten una integración fluida entre los diferentes módulos y una colaboración eficiente entre los miembros del equipo de desarrollo. Entre las herramientas clave que hemos integrado en el proceso de desarrollo, destacan Docker, Git y un sistema de CI/CD automatizado. Estas herramientas, junto con las mejores prácticas de desarrollo ágil, nos permiten entregar características de alta calidad en plazos reducidos y mantener un código limpio y modular.
+
+Además, en este proyecto hemos adoptado un enfoque basado en contenedores y entornos virtuales para gestionar de manera eficiente las dependencias, bases de datos y otros componentes del sistema. Esto garantiza que el entorno de desarrollo y producción sea consistente y escalable. La integración continua se ha establecido para automatizar las pruebas y el despliegue de nuevas funcionalidades, lo que facilita un ciclo de desarrollo rápido y con menos riesgos. A continuación, se detallan las herramientas utilizadas.
+
+### Entorno de Desarrollo Utilizado
+
+El sistema se ha desarrollado tomando como base un fork del proyecto UVLHub alojado en un repositorio independiente. Este repositorio ha permitido la gestión de las Work Items (WIs) y el desarrollo controlado de nuevas funcionalidades.
+Herramientas Principales y Versiones Usadas:
+
+|   Herramienta  |                       Descripción                       |
+|:--------------:|:-------------------------------------------------------:|
+| Python         | Lenguaje principal para el backend y scripts.           |
+| Flask          | Framework de desarrollo web para manejar la API.        |
+| Docker         | Contenerización del sistema y despliegue.               |
+| Vagrant        | Herramienta para configurar entornos virtualizados.     |
+| GitHub Actions | Herramienta CI/CD para automatizar el flujo de trabajo. |
+| Codacy         | Análisis automático del código para asegurar calidad.   |
+| Docker Hub     | Almacenamiento de imágenes Docker.                      |
+| Render         | Plataforma de despliegue en la nube.                    |
+| Vagrant        | Despliegue y configuración local de entornos.           |
+
+### Instalación del Sistema
+
+A continuación, se detallan los pasos a seguir para configurar y ejecutar el sistema tanto en un entorno local como en los subsistemas relacionado.
+En este proyecto, hemos utilizado Visual Studio Code (como el entorno de desarrollo principal. Visual Studio Code es un editor de código fuente ligero y potente que ofrece soporte para una gran variedad de lenguajes y herramientas, lo que facilita la integración con otras tecnologías y flujos de trabajo, como Git, Docker y herramientas de CI/CD.
+VSCode se ha configurado con varias extensiones y características clave que han optimizado el flujo de trabajo del equipo de desarrollo, tales como:
+Extensiones de Python: Para facilitar la escritura, depuración y ejecución de scripts Python( como Docker, Flake8…).
+Git y GitHub: Facilita el uso de servicios como Git y GitHub para gestionar el control de versiones de manera eficiente, realizar commits, pull requests y gestionar ramas.
+
+
+
+#### Requisitos Previos
+
+Asegúrate de contar con las siguientes herramientas instaladas en tu sistema:
+Git: Para clonar y gestionar el repositorio.
+Docker: Para ejecutar el sistema en contenedores.
+Python : Necesario para ejecutar el entorno Flask.
+Vagrant: Para configurar el entorno virtualizado.
+Render: Plataforma configurada previamente para despliegue en la nube.
+
+### Integración Continua y Despliegue Continuo (CI/CD)
+
+Se ha implementado un pipeline automatizado que asegura la calidad del código, el testeo y el despliegue eficiente del sistema. El flujo de trabajo incluye los siguientes pasos:
+Commit Validator:
+Verificación automática de los commits para asegurar el cumplimiento de las convenciones de mensajes y calidad.
+Lint:
+Uso de herramientas como flake8 y black para análisis estático y formateo automático del código.
+Codacy:
+Análisis automático del código fuente para identificar errores, problemas de seguridad y estándares de calidad.
+Run Tests:
+Ejecución de pruebas unitarias y de integración con herramientas como pytest. Los tests se ejecutan automáticamente en cada push o pull request.
+PR Agent Approval:
+Revisión automatizada de pull requests mediante agentes que verifican las pruebas y el análisis de calidad.
+Publicar Imágenes Docker:
+Se generan imágenes Docker a partir del código validado y se publican automáticamente en Docker Hub.
+Despliegue en Render:
+Automatización del despliegue en la plataforma Render, asegurando alta disponibilidad y accesibilidad.
+Despliegue con Vagrant:
+Para entornos locales o de pruebas, se automatiza el despliegue usando Vagrant.
+
+### Subsystems Relacionados
+
+El sistema interactúa con los siguientes subsistemas:
+Base de datos: MariaDB configurada para almacenar la información necesaria.
+Docker Hub: Almacenamiento de imágenes del sistema para facilitar el despliegue.
+Render: Plataforma para despliegue continuo en producción.
+Codacy: Servicio externo para análisis y reporte de la calidad del código.
+La configuración del entorno, la automatización con CI/CD y el uso de herramientas modernas como Docker y Vagrant aseguran que el sistema sea escalable, fácil de instalar y mantener. La documentación clara y los procesos definidos facilitan la incorporación de nuevos desarrolladores y la expansión del proyecto.
+
+
