@@ -238,7 +238,7 @@ Para gestionar de manera efectiva los cambios y colaboraciones, se ha adoptado u
 
 * **Ramas fix:** Se crean para solucionar errores de alto impacto en el proyecto. La creación de estas ramas se valorará según su necesidad.
 
-**Rama actas:** Exclusiva para la gestión de documentación relacionada con las reuniones del proyecto. Su propósito es mantener un registro organizado de las decisiones y discusiones clave.
+* **Rama actas:** Exclusiva para la gestión de documentación relacionada con las reuniones del proyecto. Su propósito es mantener un registro organizado de las decisiones y discusiones clave.
 
 ### Herramientas Utilizadas
 
@@ -250,61 +250,68 @@ El proceso de desarrollo se apoya en GitHub como plataforma central para la cola
 
 * **GitHub Workflows:** Automatizan procesos clave, como la integración continua (CI), la entrega continua (CD) y la ejecución de pruebas. Los workflows también verifican la calidad del código y aseguran que se cumplan los estándares del proyecto.
 
-Ciclo de Vida de un Cambio: De la Propuesta a la Producción
+### Ciclo de Vida de un Cambio: De la Propuesta a la Producción
+
+#### Introducción
+El ciclo comienza con la valoración del impacto del cambio. En esta etapa, se analiza si la modificación solicitada tendrá un impacto significativo en el sistema. A partir de esta evaluación, se determina el flujo de trabajo a seguir:
+
+##### Cambios con impacto significativo:
+
+Si el cambio se valora como alto impacto , se crea una nueva rama para gestionar su desarrollo de manera aislada.
+Paralelamente, se crea una issue en el sistema de gestión de incidencias para documentar el cambio, definir su alcance y dar seguimiento al progreso.
+Esto permite realizar pruebas exhaustivas y minimizar los riesgos de afectar otras funcionalidades del sistema.
+
+##### Cambios con bajo impacto:
+
+Si el cambio se considera de bajo impacto, este se corrige directamente en la rama principal de trabajo que afecte al cambio
+Aun cuando el cambio sea sencillo, se crea una issue para documentarlo formalmente y mantener un historial de modificaciones. Esto garantiza la trazabilidad y facilita el seguimiento de todas las acciones realizadas en el proyecto.
+
+#### Cambio Propuesto
 
 Para ilustrar el ciclo de vida del desarrollo, se presenta el siguiente ejemplo de un cambio propuesto al sistema:
 
-Cambio Propuesto: Borrar un workflow sin utilizar de DockerHub, ya que había dos y uno era redundante.
+**Cambio propuesto:** Borrar un workflow sin utilizar: deployment_on_dockerhub, ya que había dos y uno era redundante y no se usaba.
+Se valora el impacto del cambio: En este caso como se trataba de eliminar un workflow entero y afecta al despliegue continuo, es un cambio con un impacto alto, por lo cúal habrá que crear la rama correspondiente y su issue.
 
-Planificación y Creación del Issue:
+* #### Planificación y Creación del Issue:
 
-Se crea un issue en GitHub titulado "Eliminar workflow redundante de DockerHub". La descripción incluye el motivo del cambio y los pasos previstos para ejecutarlo.
+   Se crea un issue en GitHub titulado "Eliminar workflow redundante de DockerHub". La descripción incluye el motivo del cambio y los pasos previstos       para ejecutarlo.El issue se prioriza y se asigna al desarrollador encargado.
 
-El issue se prioriza y se asigna al desarrollador encargado.
+* #### Creación de la Rama Feature:
 
-Creación de la Rama Feature:
+   A partir de la rama develop, se crea una nueva rama feature llamada
+   fix/remove-dockerhub-workflow.
+   La rama está vinculada al issue correspondiente, asegurando trazabilidad.
 
-A partir de la rama develop, se crea una nueva rama feature llamada feature/remove-dockerhub-workflow.
+* #### Desarrollo:
 
-La rama está vinculada al issue correspondiente, asegurando trazabilidad.
+   En la rama feature, se elimina el archivo de configuración del workflow redundante.
+   Se realiza un commit descriptivo, como:
+   fix: Delete dockerhub workflow unused
 
-Desarrollo:
+* #### Pruebas:
 
-En la rama feature, se elimina el archivo de configuración del workflow redundante.
+   Se ejecutan las pruebas automatizadas para garantizar que el sistema sigue funcionando correctamente sin el workflow eliminado.
+   Los workflows restantes son validados para confirmar que continúan operativos.
 
-Se realiza un commit descriptivo, como:
+* #### Revisión de Código:
 
-chore: eliminar workflow redundante de DockerHub.
+   Se crea un pull request (PR) para fusionar la rama feature en develop.
+   El equipo revisa el PR, asegurándose de que el archivo correcto haya sido eliminado y que no existan impactos negativos.
 
-Pruebas:
+* #### Integración en Develop:
 
-Se ejecutan pruebas para garantizar que el sistema sigue funcionando correctamente sin el workflow eliminado.
+   Después de aprobar el PR, los cambios se fusionan en develop. Esto dispara un workflow que valida el estado del repositorio tras el cambio.
 
-Los workflows restantes son validados para confirmar que continúan operativos.
+* #### Preparación para Producción:
 
-Revisión de Código:
+   Cuando develop está listo para un lanzamiento, se crea un PR para fusionar los cambios en main.
 
-Se crea un pull request (PR) para fusionar la rama feature en develop.
+* #### Despliegue en Producción:
 
-El equipo revisa el PR, asegurándose de que el archivo correcto haya sido eliminado y que no existan impactos negativos.
-
-Integración en Develop:
-
-Después de aprobar el PR, los cambios se fusionan en develop. Esto dispara un workflow que valida el estado del repositorio tras el cambio.
-
-Preparación para Producción:
-
-Cuando develop está listo para un lanzamiento, se crea un PR para fusionar los cambios en main.
-
-Se etiquetan los cambios con un número de versión, como v1.2.1.
-
-Despliegue en Producción:
-
-
-Los cambios en main activan un workflow de entrega continua, implementando el repositorio actualizado en producción.
+   Los cambios en main activan un workflow de despliegue continuo e integración continua , implementando el repositorio actualizado en producción.
 
 Se verifica en el entorno de producción que el workflow redundante ya no esté presente y que el sistema funcione correctamente.
-
 
 
 ## Entorno de desarrollo 
