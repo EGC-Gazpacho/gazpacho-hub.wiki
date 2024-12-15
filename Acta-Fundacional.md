@@ -25,7 +25,9 @@ Se constituye formalmente el proyecto **"Gazpacho-Hub"**, cuyo objetivo principa
 
 # Reclutamiento
 
-El proceso de reclutamiento no se ha realizado en esta asignatura, ya que el grupo se formó en la asignatura de **Diseño y Pruebas 1**. Para realizar el reclutamiento, hicimos uso de la aplicación **WhatsApp**. En ella, el jefe de proyecto envió un mensaje al grupo de clase en el que establecía las condiciones generales y la nota mínima que estimó conveniente para establecer el trabajo semanal que se iba a dedicar a la asignatura. El resto de los integrantes aceptaron estas condiciones y solicitaron unirse al grupo.
+gazpacho-hub1: El proceso de reclutamiento no se ha realizado en esta asignatura, ya que el grupo se formó en la asignatura de **Diseño y Pruebas 1**. Para realizar el reclutamiento, hicimos uso de la aplicación **WhatsApp**. En ella, el jefe de proyecto envió un mensaje al grupo de clase en el que establecía las condiciones generales y la nota mínima que estimó conveniente para establecer el trabajo semanal que se iba a dedicar a la asignatura. El resto de los integrantes aceptaron estas condiciones y solicitaron unirse al grupo.
+
+gazpacho-hub2: El grupo ya se conocía de años anteriores y decidió juntarse para realizar este proyecto. Todos teníamos claras las condiciones y sabíamos que íbamos a trabajar correctamente para superar los objetivos de la asignatura
 
 ---
 
