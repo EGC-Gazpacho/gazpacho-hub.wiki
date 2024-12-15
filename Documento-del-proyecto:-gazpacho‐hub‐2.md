@@ -49,25 +49,25 @@ Optimizar el flujo de trabajo del equipo mediante herramientas de integración c
 
 Se desarrollaron cinco work items principales que fortalecen las capacidades de UVLHub: 
  
-**Download All Datasets:** Una funcionalidad que permite descargar todos los conjuntos de datos disponibles con un solo clic, optimizando la experiencia del usuario en la extracción de grandes volúmenes de datos.
+* **Download All Datasets:** Una funcionalidad que permite descargar todos los conjuntos de datos disponibles con un solo clic, optimizando la experiencia del usuario en la extracción de grandes volúmenes de datos.
 
-**Select Backup Database:** Un módulo que facilita la selección y gestión de bases de datos de respaldo, aumentando la seguridad y confiabilidad de la información almacenada.
+* **Select Backup Database:** Un módulo que facilita la selección y gestión de bases de datos de respaldo, aumentando la seguridad y confiabilidad de la información almacenada.
 
-**Search Queries:** Un motor de búsqueda avanzada que permite realizar consultas de modelos de forma eficiente, mejorando el acceso a información específica.
+* **Search Queries:** Un motor de búsqueda avanzada que permite realizar consultas de modelos de forma eficiente, mejorando el acceso a información específica.
 
-**Dashboard:** Un panel de control interactivo que proporciona métricas clave y datos relevantes a los usuarios, diseñado con un enfoque en claridad visual y usabilidad.
+* **Dashboard:** Un panel de control interactivo que proporciona métricas clave y datos relevantes a los usuarios, diseñado con un enfoque en claridad visual y usabilidad.
 
-**Remember My Password:** Una funcionalidad que permite restablecer la contraseña de un usuario en el caso de haberla olvidado, a través de un mensaje de correo electrónico.
+* **Remember My Password:** Una funcionalidad que permite restablecer la contraseña de un usuario en el caso de haberla olvidado, a través de un mensaje de correo electrónico.
 
 ### Gestión del Cambio y Estrategia de Trabajo
 
 El éxito del proyecto fue posible gracias a un sólido enfoque en la gestión del cambio. Este enfoque se basó en:
 
-**Taxonomía de issues:** Se estableció una clasificación de issues en Work Items (WI) e incidencias. Los WI representan mejoras planificadas, mientras que las incidencias corresponden a problemas imprevistos o defectos detectados.
+* **Taxonomía de issues:** Se estableció una clasificación de issues en Work Items (WI) e incidencias. Los WI representan mejoras planificadas, mientras que las incidencias corresponden a problemas imprevistos o defectos detectados.
 
-**Prioridades claras:** Los WI e incidencias se priorizaron en niveles (High, Medium y Low) según su impacto y urgencia, garantizando que las tareas críticas recibieran atención inmediata.
+* **Prioridades claras:** Los WI e incidencias se priorizaron en niveles (High, Medium y Low) según su impacto y urgencia, garantizando que las tareas críticas recibieran atención inmediata.
 
-**Flujo de trabajo definido:** Cada issue pasó por los estados de Todo, In Progress, In Review y Done, lo que permitió un seguimiento eficiente mediante herramientas como Jira o Trello.
+* **Flujo de trabajo definido:** Cada issue pasó por los estados de Todo, In Progress, In Review y Done, lo que permitió un seguimiento eficiente mediante herramientas como Jira o Trello.
 
 Adicionalmente, se adoptó una estrategia de ramificación basada en una desviación de Gitflow para el desarrollo, utilizando ramas como main, develop, feature y actas. Esto garantizó una integración ordenada de nuevas características y un historial de cambios claro.
 
@@ -77,23 +77,23 @@ Para mantener altos estándares de calidad, se integraron pruebas automatizadas 
 
 #### Pruebas Automatizadas:
 
-**Unitarias:** Validaron funciones y métodos individuales utilizando pytest.
+* **Unitarias:** Validaron funciones y métodos individuales utilizando pytest.
 
-**Integración:** Comprobaron la interacción entre diferentes módulos y servicios externos.
+* **Integración:** Comprobaron la interacción entre diferentes módulos y servicios externos.
 
-**Interfaz:** Simularon interacciones de usuarios con Selenium para verificar la funcionalidad visual.
+* **Interfaz:** Simularon interacciones de usuarios con Selenium para verificar la funcionalidad visual.
 
-**Rendimiento:** Usando Locust, se evaluó la capacidad de la plataforma para manejar múltiples usuarios simultáneos.
+* **Rendimiento:** Usando Locust, se evaluó la capacidad de la plataforma para manejar múltiples usuarios simultáneos.
 
 #### Workflows de GitHub Actions:
 
-**Tests:** Automatizaron pruebas unitarias e integración, configurando el entorno y ejecutando verificaciones automáticamente.
+* **Tests:** Automatizaron pruebas unitarias e integración, configurando el entorno y ejecutando verificaciones automáticamente.
 
-**Lint:** Aseguraron la calidad del código Python mediante análisis con Flake8.
+* **Lint:** Aseguraron la calidad del código Python mediante análisis con Flake8.
 
-**Validación de commits:** Aplicaron políticas claras de mensajes de commit para mantener la coherencia en el historial de cambios.
+* **Validación de commits:** Aplicaron políticas claras de mensajes de commit para mantener la coherencia en el historial de cambios.
 
-**Aprobación de PRs:** Facilitaron la integración controlada de nuevas características a través de un sistema de revisiones automatizado y humano.
+* **Aprobación de PRs:** Facilitaron la integración controlada de nuevas características a través de un sistema de revisiones automatizado y humano.
 
 ### Despliegue Continuo
 
@@ -113,11 +113,11 @@ Automatizó la creación de entornos consistentes, asegurando que las versiones 
 
 Los resultados alcanzados ofrecen múltiples beneficios:
 
-**Mejora en la experiencia del usuario:** Las funcionalidades implementadas optimizan procesos clave, como la gestión de datos y la autenticación.
+* **Mejora en la experiencia del usuario:** Las funcionalidades implementadas optimizan procesos clave, como la gestión de datos y la autenticación.
 
-**Aumento de la confiabilidad:** La integración de herramientas avanzadas y un flujo de trabajo estructurado garantizan un producto final estable y seguro.
+* **Aumento de la confiabilidad:** La integración de herramientas avanzadas y un flujo de trabajo estructurado garantizan un producto final estable y seguro.
 
-**Escalabilidad y sostenibilidad:** El uso de Docker y Vagrant facilita la expansión del proyecto y reduce el tiempo de configuración para nuevos desarrolladores.
+* **Escalabilidad y sostenibilidad:** El uso de Docker y Vagrant facilita la expansión del proyecto y reduce el tiempo de configuración para nuevos desarrolladores.
 
 
 ## Descripción del sistema
@@ -230,13 +230,13 @@ El proceso de desarrollo seguido en este proyecto combina estrategias modernas d
 
 Para gestionar de manera efectiva los cambios y colaboraciones, se ha adoptado una estrategia de ramificación basada en una desviación de Gitflow. Este enfoque utiliza un conjunto fijo de ramas que cumplen roles específicos:
 
-**Rama main:** Actúa como el tronco principal del proyecto. Esta rama siempre contiene una versión estable y lista para ser desplegada en producción. Su mantenimiento implica fusionar únicamente cambios que han sido completamente probados e integrados.
+* **Rama main:** Actúa como el tronco principal del proyecto. Esta rama siempre contiene una versión estable y lista para ser desplegada en producción. Su mantenimiento implica fusionar únicamente cambios que han sido completamente probados e integrados.
 
-**Rama develop:** Es el centro de integración del trabajo en progreso. Todas las nuevas características o correcciones pasan por esta rama antes de ser fusionadas en main. Esto asegura que el equipo siempre tenga un entorno actualizado para pruebas y desarrollo colaborativo.
+* **Rama develop:** Es el centro de integración del trabajo en progreso. Todas las nuevas características o correcciones pasan por esta rama antes de ser fusionadas en main. Esto asegura que el equipo siempre tenga un entorno actualizado para pruebas y desarrollo colaborativo.
 
-**Ramas feature:** Se crean a partir de develop y representan unidades de trabajo específicas, como nuevas funcionalidades o mejoras. Una vez completado el desarrollo y las pruebas, estas ramas se fusionan nuevamente en develop, permitiendo que la rama principal del desarrollo evolucione de forma incremental.
+* **Ramas feature:** Se crean a partir de develop y representan unidades de trabajo específicas, como nuevas funcionalidades o mejoras. Una vez completado el desarrollo y las pruebas, estas ramas se fusionan nuevamente en develop, permitiendo que la rama principal del desarrollo evolucione de forma incremental.
 
-**Ramas fix:** Se crean para solucionar errores de alto impacto en el proyecto. La creación de estas ramas se valorará según su necesidad.
+* **Ramas fix:** Se crean para solucionar errores de alto impacto en el proyecto. La creación de estas ramas se valorará según su necesidad.
 
 **Rama actas:** Exclusiva para la gestión de documentación relacionada con las reuniones del proyecto. Su propósito es mantener un registro organizado de las decisiones y discusiones clave.
 
@@ -244,11 +244,11 @@ Para gestionar de manera efectiva los cambios y colaboraciones, se ha adoptado u
 
 El proceso de desarrollo se apoya en GitHub como plataforma central para la colaboración, el control de versiones y la automatización de tareas. Las principales herramientas y prácticas implementadas incluyen:
 
-**GitHub Issues:** Sirven para planificar, priorizar y documentar las tareas del proyecto. Cada issue representa un elemento de trabajo, como una nueva funcionalidad, realización de tests, corrección de errores o tarea de documentación.
+* **GitHub Issues:** Sirven para planificar, priorizar y documentar las tareas del proyecto. Cada issue representa un elemento de trabajo, como una nueva funcionalidad, realización de tests, corrección de errores o tarea de documentación.
 
-**Proyectos de GitHub:** Se han utilizado tableros de proyectos para organizar y visualizar el flujo de trabajo. Estos tableros permiten clasificar las tareas en columnas como "Pendiente", "En Progreso" y "Terminado", facilitando la gestión de prioridades y el seguimiento del progreso.
+* **Proyectos de GitHub:** Se han utilizado tableros de proyectos para organizar y visualizar el flujo de trabajo. Estos tableros permiten clasificar las tareas en columnas como "Pendiente", "En Progreso" y "Terminado", facilitando la gestión de prioridades y el seguimiento del progreso.
 
-**GitHub Workflows:** Automatizan procesos clave, como la integración continua (CI), la entrega continua (CD) y la ejecución de pruebas. Los workflows también verifican la calidad del código y aseguran que se cumplan los estándares del proyecto.
+* **GitHub Workflows:** Automatizan procesos clave, como la integración continua (CI), la entrega continua (CD) y la ejecución de pruebas. Los workflows también verifican la calidad del código y aseguran que se cumplan los estándares del proyecto.
 
 Ciclo de Vida de un Cambio: De la Propuesta a la Producción
 
@@ -345,39 +345,39 @@ Git y GitHub: Facilita el uso de servicios como Git y GitHub para gestionar el c
 #### Requisitos Previos
 
 Asegúrate de contar con las siguientes herramientas instaladas en tu sistema:
-Git: Para clonar y gestionar el repositorio.
-Docker: Para ejecutar el sistema en contenedores.
-Python : Necesario para ejecutar el entorno Flask.
-Vagrant: Para configurar el entorno virtualizado.
-Render: Plataforma configurada previamente para despliegue en la nube.
+* Git: Para clonar y gestionar el repositorio.
+* Docker: Para ejecutar el sistema en contenedores.
+* Python : Necesario para ejecutar el entorno Flask.
+* Vagrant: Para configurar el entorno virtualizado.
+* Render: Plataforma configurada previamente para despliegue en la nube.
 
 ### Integración Continua y Despliegue Continuo (CI/CD)
 
 Se ha implementado un pipeline automatizado que asegura la calidad del código, el testeo y el despliegue eficiente del sistema. El flujo de trabajo incluye los siguientes pasos:
-Commit Validator:
+* Commit Validator:
 Verificación automática de los commits para asegurar el cumplimiento de las convenciones de mensajes y calidad.
-Lint:
+* Lint:
 Uso de herramientas como flake8 y black para análisis estático y formateo automático del código.
-Codacy:
+* Codacy:
 Análisis automático del código fuente para identificar errores, problemas de seguridad y estándares de calidad.
-Run Tests:
+* Run Tests:
 Ejecución de pruebas unitarias y de integración con herramientas como pytest. Los tests se ejecutan automáticamente en cada push o pull request.
-PR Agent Approval:
+* PR Agent Approval:
 Revisión automatizada de pull requests mediante agentes que verifican las pruebas y el análisis de calidad.
-Publicar Imágenes Docker:
+* Publicar Imágenes Docker:
 Se generan imágenes Docker a partir del código validado y se publican automáticamente en Docker Hub.
-Despliegue en Render:
+* Despliegue en Render:
 Automatización del despliegue en la plataforma Render, asegurando alta disponibilidad y accesibilidad.
-Despliegue con Vagrant:
+* Despliegue con Vagrant:
 Para entornos locales o de pruebas, se automatiza el despliegue usando Vagrant.
 
 ### Subsystems Relacionados
 
 El sistema interactúa con los siguientes subsistemas:
-Base de datos: MariaDB configurada para almacenar la información necesaria.
-Docker Hub: Almacenamiento de imágenes del sistema para facilitar el despliegue.
-Render: Plataforma para despliegue continuo en producción.
-Codacy: Servicio externo para análisis y reporte de la calidad del código.
+* Base de datos: MariaDB configurada para almacenar la información necesaria.
+* Docker Hub: Almacenamiento de imágenes del sistema para facilitar el despliegue.
+* Render: Plataforma para despliegue continuo en producción.
+* Codacy: Servicio externo para análisis y reporte de la calidad del código.
 La configuración del entorno, la automatización con CI/CD y el uso de herramientas modernas como Docker y Vagrant aseguran que el sistema sea escalable, fácil de instalar y mantener. La documentación clara y los procesos definidos facilitan la incorporación de nuevos desarrolladores y la expansión del proyecto.
 
 
