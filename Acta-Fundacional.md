@@ -5,7 +5,7 @@
 | Nombre                         | ID Number    | UVUS         |
 |---------------------------------|--------------|--------------|
 | Andrés Martínez Reviriego       | 17478255A    | andmarrev    |
-| Francisco Javier Calderoón Rodríguez | 78233219F | fracalrod3   |
+| Francisco Javier Calderón Rodríguez | 78233219F | fracalrod3   |
 | Hugo Borrego Angulo             | 53348457A   | hugborang |
 | Iván Ramírez Lara               | 77852382G    | ivaramlar    |
 | Javier Rodríguez Reina          | 30282701G    | javrodrei    |
