@@ -3,10 +3,10 @@ Grupo 2
 Curso escolar: 2024/2025  
 Asignatura: Evolución y gestión de la configuración  
 ## Miembros del grupo:
-Borrego Angulo, Hugo
-Duque Colete, Rafael
-Martínez Reviriego, Andrés
-Rodríguez Reina, Javier
+Borrego Angulo, Hugo  
+Duque Colete, Rafael  
+Martínez Reviriego, Andrés  
+Rodríguez Reina, Javier  
 Romero Sánchez, Rúben
 ## Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |     Work Item     |
