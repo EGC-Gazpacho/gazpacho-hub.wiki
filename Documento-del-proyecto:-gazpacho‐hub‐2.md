@@ -13,10 +13,10 @@ Romero Sánchez, Rubén
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
 | Borrego Angulo, Hugo  | HH    | 13      | 352  | 8   | 3    | **24-Download all datasets:** crear botón para descargar todos los datasets del respositorio|
 | Duque Colete, Rafael  | HH    | 120     | 6376  | 43   | 9     | **5-Select backup database:** realizar backup del dataset a github |
-| Martínez Reviriego, Andrés | HH    | 43      | 3,150  | ZZ   | 5     | **14-Search queries:** explorar modelos y poder descargarlos |
+| Martínez Reviriego, Andrés | HH    | 43      | 3,150  | 8   | 5     | **14-Search queries:** explorar modelos y poder descargarlos |
 | Rodríguez Reina, Javier  | HH    | 51      | 3041  | ZZ   | 7     | **34-Dashboard:** mostrar estadísticas de datasets y usuarios |
 | Romero Sánchez, Rubén  | HH    | 12      | 667  | ZZ   | 4     | **38-Remember my password:** restablecer la contraseña del usuario  |
-| TOTAL              | tHH   | tXX     | tYY | tZZ  | tII    | N/A |
+| TOTAL              | tHH   | 239     | 13586 | tZZ  | 28    | N/A |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
