@@ -3,19 +3,19 @@ Grupo 1
 Curso escolar: 2024/2025  
 Asignatura: Evolución y gestión de la configuración  
 ## Miembros del grupo:
-Borrego Angulo, Hugo  
-Duque Colete, Rafael  
-Martínez Reviriego, Andrés  
-Rodríguez Reina, Javier  
-Romero Sánchez, Rubén
+Abouri, Mohamed
+Cabello Ranea, Rafael  
+Calderón Rodríguez, Francisco Javier
+González Lucena, Juan Antonio
+Ramírez Lara, Iván
 ## Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |     Work Item     |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
-| Borrego Angulo, Hugo  | HH    | 13      | 352  | 8   | 3    | **24-Download all datasets:** crear botón para descargar todos los datasets del respositorio|
-| Duque Colete, Rafael  | HH    | 120     | 6376  | 43   | 9     | **5-Select backup database:** realizar backup del dataset a github |
-| Martínez Reviriego, Andrés | HH    | 43      | 3,150  | ZZ   | 5     | **14-Search queries:** explorar modelos y poder descargarlos |
-| Rodríguez Reina, Javier  | HH    | 51      | 3041  | ZZ   | 7     | **34-Dashboard:** mostrar estadísticas de datasets y usuarios |
-| Romero Sánchez, Rubén  | HH    | 12      | 667  | ZZ   | 4     | **38-Remember my password:** restablecer la contraseña del usuario  |
+| Abouri, Mohamed  | HH    | 32      |  987  |  ZZ  |   6  | **11-Advanced Filtering:** Opciones avanzadas de búsqueda de Datasets|
+| Cabello Ranea, Rafael  | HH    | 33     |  16909  |  ZZ  |   18   | **9-Create Communities:** Crear, unirse y ver comunidades de usuarios |
+| Calderón Rodríguez, Francisco Javier | 39    |   1803    |   | ZZ   |   2   | **31-Rate Datasets:** Puntuar Datasets y ver la puntuación |
+| González Lucena, Juan Antonio  | HH    | 15      | 602  | ZZ   |   2   | **41-View User Profile:** Ver datasets subidos por los usuarios |
+| Ramírez Lara, Iván  | HH    | 32      | 1235  | ZZ   | 7     | **29-Download In different Formats:** Descargar cada Dataset en diferentes formatos  |
 | TOTAL              | tHH   | tXX     | tYY | tZZ  | tII    | N/A |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
@@ -28,7 +28,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
 
 ## Integración con otros equipos
-El equipo gazpacho-hub-2 se ha integrado con el equipo gazpacho-hub-1 utilizando el mismo repositorio y compartiendo el acta fundacional para así realizar un proyecto más completo, aspirando a la máxima nota posible y aprendiendo los métodos de integración y despliegue continuo en un entorno más complejo.
+El equipo gazpacho-hub-1 se ha integrado con el equipo gazpacho-hub-2 utilizando el mismo repositorio y compartiendo el acta fundacional para así realizar un proyecto más completo, aspirando a la máxima nota posible y aprendiendo los métodos de integración y despliegue continuo en un entorno más complejo.
 
 # Resumen ejecutivo
 
@@ -49,15 +49,15 @@ Optimizar el flujo de trabajo del equipo mediante herramientas de integración c
 
 Se desarrollaron cinco work items principales que fortalecen las capacidades de UVLHub: 
  
-**Download All Datasets:** Una funcionalidad que permite descargar todos los conjuntos de datos disponibles con un solo clic, optimizando la experiencia del usuario en la extracción de grandes volúmenes de datos.
+**Advanced Filtering:** Una funcionalidad que permite filtrar todos los conjuntos de datos disponibles a la hora de explorar los disponibles, optimizando la experiencia del usuario en la extracción de grandes volúmenes de datos.
 
-**Select Backup Database:** Un módulo que facilita la selección y gestión de bases de datos de respaldo, aumentando la seguridad y confiabilidad de la información almacenada.
+**Create Communities:** Un módulo que permite la creación y gestión de comunidades, fomentando la participación e interacción de los usuarios tanto entre ellos como con los datasets o conjuntos de datos de la comunidad.
 
-**Search Queries:** Un motor de búsqueda avanzada que permite realizar consultas de modelos de forma eficiente, mejorando el acceso a información específica.
+**Rate Datasets:** Un módulo que permite puntuar los conjuntos de datos y visualizar la media asignada a cada uno, permitiendo a los usuarios tomar mejores decisiones y compartir su opinión de forma numérica.
 
-**Dashboard:** Un panel de control interactivo que proporciona métricas clave y datos relevantes a los usuarios, diseñado con un enfoque en claridad visual y usabilidad.
+**View User Profile:** Un módulo que permite a los usuarios ver qué conjuntos de datos han subido.
 
-**Remember My Password:** Una funcionalidad que permite restablecer la contraseña de un usuario en el caso de haberla olvidado, a través de un mensaje de correo electrónico.
+**Download In Different Formats:** Una funcionalidad que permite descargar un conjunto de datos en el formato que considere más apropiado, optimizando la experiencia del usuario en la extracción de grandes volúmenes de datos.
 
 ### Gestión del Cambio y Estrategia de Trabajo
 
@@ -158,68 +158,94 @@ Cada repositorio tiene un módulo específico en UVLHub que gestiona la comunica
 
 ### Cambios en el proyecto
 
-#### 5-Select Backup Dataset (Dificultad:High)
-Esta funcionalidad permite realizar una copia de seguridad del dataset en un repositorio de GitHub. El sistema proporciona una interfaz intuitiva para seleccionar el conjunto de datos que se desea respaldar y, posteriormente, se realiza la subida automática al repositorio configurado. La integración con la API de GitHub asegura que el proceso sea seguro, eficiente y que los datos se almacenen correctamente.
-
-Los usuarios podrán definir el mensaje de commit, el nombre de la organización/dueño, repositorio y si es nuevo o existente, rama a la que se quiere subir, tipo de licencia, además  proporcionar un token de acceso y verificar que los archivos se han transferido con éxito. Esta funcionalidad es fundamental para garantizar la preservación y disponibilidad de los datos en caso de pérdida o fallos locales.
+#### 9-Create Communities (Dificultad:High)
+Esta funcionalidad permite crear una comunidad a la que podrán unirse otros usuarios. El sistema proporciona una interfaz intuitiva para unirse y abandonar dicha comunidad, así como visualizar los datasets a los que están asociadas.
   
-**Pasos principales del proceso:**
-Seleccionar el dataset que se desea respaldar.
-Proporcionar credenciales y configuración del repositorio en GitHub.
-Subir automáticamente el dataset al repositorio utilizando la API de GitHub.
-Notificar al usuario sobre el éxito o fallo del proceso.
+**Flujo del proceso (Creación/Unión):**
 
-#### 14- Search Queries (Dificultad:High)
-La funcionalidad de búsqueda de modelos proporciona a los usuarios una herramienta para explorar y localizar modelos UVL dentro del sistema. La interfaz permite realizar consultas avanzadas mediante palabras claves, facilitando la búsqueda de modelos relevantes. Una vez encontrados, los usuarios podrán descargarlos directamente desde la plataforma.
+El usuario accede con su cuenta.
 
-**Características clave:**
-Filtros avanzados: búsqueda por nombre
-Opción de descargar modelos específicos seleccionados por el usuario.
-Esto resulta útil para usuarios que trabajan en proyectos colaborativos o que necesitan acceder rápidamente a modelos específicos para reutilizarlos o analizarlos.
+En la opción "Explore Communities" se observa qué comunidades han sido creadas.
+
+El usuario pulsa el botón "Create New Community" para crear una nueva comunidad, o el nombre de una previamente creada.
+
+En caso de una ya creada, pulsa entonces el botón "Join Community" para unirse o "Leave Community" para abandonarla.
+
+En caso de una nueva, se habrá de introducir Nombre, Descripción y Tipo de Comunidad, y pulsar "Save Community".
+
+**Flujo del proceso (Gestión):**
+
+El usuario accede con su cuenta.
+
+En la opción "My Communities" se observa de qué comunidades forma parte el usuario.
+
+Para gestionar la comunidad, el usuario dispone de tres botones: "Administrate Community", Administrar Comunidad; "Edit Community", Editar Comunidad; y "Delete Community", Eliminar Comunidad.
+
+Administar Comunidad nos permite eliminar miembros o hacerlos administradores.
+
+Editar Comunidad nos permite cambiar el nombre y la descripción de esta.
+
+Eliminar Comunidad nos permite eliminarla.
 
 
+#### 9-Advanced Filtering (Dificultad:High)
 
-#### 24- Download All Dataset (Dificultad: Media)
-Se implementará un botón específico que permite descargar todos los datasets del repositorio en todos los formato. Esta funcionalidad está orientada a usuarios que necesitan una copia completa de todos los modelos UVL o datos almacenados. El sistema comprimirá los archivos en un formato  para facilitar su transferencia y posterior acceso.
+La funcionalidad de filtrado avanzado permite a los usuarios ser más concretos en la búsqueda de conjuntos de datos, especificando título, descripción, autores, etiquetas, archivos, tipo de publicación, número de características, número de productos, etc.
 
-
-**Funcionamiento:**
-El usuario hace clic en el botón “Download all Datasets!”.
-El sistema recopila todos los datasets del repositorio.
-Se genera automáticamente un archivo comprimido que incluye todos los dataset y los archivos en todos los formatos.
-El archivo se descarga en el dispositivo del usuario.
-Esta opción simplifica el acceso a grandes volúmenes de información y ahorra tiempo a los usuarios al evitar descargas individuales.
-
-
-#### 34- Dashboard (Dificultad: Media)
-La funcionalidad de Dashboard permite visualizar de manera gráfica distintas estadísticas relacionadas con los datasets de todo uvlhub y los datasets de el usuario logueado.
-Los dashboards están divididos en generales y de usuarios:
-
-**Generales:**
-Estadísticas generales.
-Número de datasets por autor.
-Número de descargas/visualicaciones por dataset .
-Número de descargas/visualiaciones en los últimos meses.
-De usuario: 
-Gráfico de tartas con las descargas/visualizaciones por cada dataset del usuario logueado. 
-Número de descargas/visualizaciones de datasets del usuario logueado en los últimos meses.
-
-**Caracterísiticas destacadas:** 
-Visualización mediante gráficos interactivos (tabla, barras, líneas y diagrama de tarta).
-Actualización en tiempo real de las métricas.
-
-#### 38- Remember My Password (Dificultad: Baja)
-La funcionalidad de restablecimiento de contraseña permite a los usuarios recuperar el acceso a su cuenta en caso de olvidar su contraseña. El proceso incluye un sistema seguro y automatizado que valida la identidad del usuario y genera una nueva contraseña.
 
 **Flujo del proceso:**
-El usuario hace clic en la opción “ Forgot your password?” en la interfaz de inicio de sesión.
-Se solicita el correo electrónico asociado a la cuenta del usuario.
-El sistema envía un correo electrónico con un enlace seguro para restablecer la contraseña.
-El usuario accede al enlace, establece una nueva contraseña y confirma el cambio.
-Se notifica al usuario que la contraseña ha sido restablecida con éxito.
-Esta funcionalidad mejora la experiencia del usuario y garantiza un proceso sencillo y seguro para recuperar el acceso a la plataforma.
+
+El usuario accede con su cuenta.
+
+El usuario accede al menú "Explore".
+
+En las barras de búsqueda de la derecha, indica las opciones pertinentes de filtrado.
+
+La página se actualiza, filtrando la selección elegida por el usuario.
 
 
+#### 31- Rate Datasets (Dificultad: Media)
+Para la funcionalidad de puntuar conjuntos de datos se implementará una serie de estrellas que permitirá a los usuarios asignar puntuaciones a los Datasets, así como visualizar la media de las puntuaciones asignadas por todos los usuarios.
+
+**Flujo del Proceso:**
+
+El usuario accede con su cuenta.
+
+En "Home" y "Explore", se observa la puntuación en cada Dataset.
+
+El usuario accede a la visualización de un Dataset (botón "view dataset").
+
+El usuario pulsa, de la selección de la derecha, la estrella de 1 a 5.
+
+El usuario pulsa el botón "Rate".
+
+La página se actualiza para visualizar la nueva media.
+
+
+#### 29-Download In Different Formats (Dificultad: Media)
+La funcionalidad de descarga en diferentes formatos permite a los usuarios descargar cada conjunto de datos en xml, json o yaml. El proceso se realiza mediante diferentes botones.
+
+**Flujo del proceso:**
+
+El usuario busca un conjunto de datos concreto.
+
+El usuario accede a la visualización de un Dataset (botón "view dataset").
+
+El usuario pulsa el botón "Download in .xml", "Download in .yaml", ó "Download in .json".
+
+Se descarga un archivo comprimido que contiene el conjunto de datos en el formato indicado.
+
+
+#### 41-View User Profile (Dificultad: Baja)
+La funcionalidad de ver perfil de usuario permite al usuario observar qué conjuntos de datos ha subido cada usuario.
+
+**Flujo del Proceso:** 
+
+El usuario accede con su cuenta.
+
+El usuario accede a la opción "List of users".
+
+En pantalla podrá visualizar todos los usuarios del sistema y qué datasets o conjuntos de datos han subido a la plataforma.
 
 
 ## Visión Global del Proceso de Desarrollo
