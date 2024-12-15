@@ -14,7 +14,7 @@ Romero Sánchez, Rubén
 | Borrego Angulo, Hugo  | HH    | 13      | 352  | 8   | 3    | **24-Download all datasets:** crear botón para descargar todos los datasets del respositorio|
 | Duque Colete, Rafael  | HH    | 120     | 6376  | 43   | 9     | **5-Select backup database:** realizar backup del dataset a github |
 | Martínez Reviriego, Andrés | HH    | 43      | 3,150  | 8   | 5     | **14-Search queries:** explorar modelos y poder descargarlos |
-| Rodríguez Reina, Javier  | HH    | 51      | 3041  | ZZ   | 7     | **34-Dashboard:** mostrar estadísticas de datasets y usuarios |
+| Rodríguez Reina, Javier  | HH    | 51      | 3041  | 24  | 7     | **34-Dashboard:** mostrar estadísticas de datasets y usuarios |
 | Romero Sánchez, Rubén  | HH    | 12      | 667  | ZZ   | 4     | **38-Remember my password:** restablecer la contraseña del usuario  |
 | TOTAL              | tHH   | 239     | 13586 | tZZ  | 28    | N/A |
 
@@ -200,13 +200,16 @@ Estadísticas generales.
 Número de datasets por autor.
 Número de descargas/visualicaciones por dataset .
 Número de descargas/visualiaciones en los últimos meses.
-De usuario: 
+
+**De usuario:** 
 Gráfico de tartas con las descargas/visualizaciones por cada dataset del usuario logueado. 
 Número de descargas/visualizaciones de datasets del usuario logueado en los últimos meses.
 
 **Caracterísiticas destacadas:** 
 Visualización mediante gráficos interactivos (tabla, barras, líneas y diagrama de tarta).
 Actualización en tiempo real de las métricas.
+
+**Nota importante:** Los seeder iniciales no tienen ni descargas ni visualizaciones asociadas a los datasets por lo que no muestran datos en las gráficas. Para que aparezcan deben descargarse o visualizarse algunos datasests. 
 
 #### 38- Remember My Password (Dificultad: Baja)
 La funcionalidad de restablecimiento de contraseña permite a los usuarios recuperar el acceso a su cuenta en caso de olvidar su contraseña. El proceso incluye un sistema seguro y automatizado que valida la identidad del usuario y genera una nueva contraseña.
