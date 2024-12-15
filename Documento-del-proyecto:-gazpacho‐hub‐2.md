@@ -32,6 +32,108 @@ El equipo gazpacho-hub-2 se ha integrado con el equipo gazpacho-hub-1 utilizando
 
 # Resumen ejecutivo
 
+## Descripción del sistema
+
+### Introducción
+UVLHub es una aplicación web diseñada para facilitar la carga y gestión de archivos .uvl en repositorios personalizados, en este caso zenodo. El sistema actúa como una capa intermedia entre el usuario y los servicios de almacenamiento, asegurando una experiencia optimizada y simplificada para la gestión de datos.
+
+### Funcionalidades principales
+
+#### Carga de archivos UVL a repositorios personalizados
+Una de las funcionalidades más destacadas de UVLHub es la capacidad de cargar archivos .uvl directamente a diferentes repositorios externos, en este caso a Zenodo, permitiendo una experiencia centralizada para la gestión de datos. Los usuarios pueden seleccionar el repositorio al que desean subir sus archivos, como Zenodo o GitHub, cada uno con su propia configuración específica.
+Para facilitar el proceso, UVLHub proporciona una interfaz sencilla que guía al usuario en cada paso, desde la selección del archivo hasta la confirmación de la carga. 
+
+#### Validación de los datos antes de la carga
+La validación de datos es un aspecto crítico en UVLHub. Antes de subir cualquier archivo, el sistema realiza una serie de comprobaciones automáticas para garantizar que el archivo .uvl cumple con los requisitos establecidos. Estas validaciones incluyen la verificación de la estructura del archivo, el tamaño, y la integridad de los datos, asegurando que no se produzcan errores durante el proceso de carga.
+Además, se valida la información proporcionada por el usuario, como el título, la descripción y los metadatos asociados al archivo. Esto no solo mejora la calidad de los datos subidos, sino que también garantiza la coherencia y el cumplimiento de los estándares de cada repositorio.
+
+#### Notificaciones en tiempo real
+UVLHub incorpora un sistema de notificaciones que informa al usuario sobre el progreso y el estado de las operaciones realizadas. Desde el inicio del proceso de carga hasta su finalización, el sistema genera mensajes claros que indican si la operación fue exitosa o si hubo errores.
+Por ejemplo, si un archivo no cumple con los requisitos de validación, el sistema notifica inmediatamente al usuario, señalando el problema específico y ofreciendo soluciones. Este enfoque proactivo reduce la frustración y el tiempo dedicado a corregir errores, mejorando significativamente la experiencia del usuario.
+
+#### Gestión de múltiples repositorios
+Otra característica clave de UVLHub es su compatibilidad con múltiples plataformas de almacenamiento. Originalmente diseñado para trabajar con Zenodo, el sistema ha sido ampliado para incluir soporte para GitHub y Figshare(Como se verá en uno de los WIs). Esta expansión responde a la necesidad de los usuarios de diversificar sus opciones de almacenamiento, especialmente en entornos donde los requisitos de acceso y colaboración varían.
+Cada repositorio tiene un módulo específico en UVLHub que gestiona la comunicación con su API respectiva. Por ejemplo, para GitHub, el sistema permite a los usuarios especificar detalles como el nombre del repositorio y el token de acceso, asegurando que la carga se realice de manera segura y eficiente.
+
+### Arquitectura de UVLHUB
+
+|        Componente       |                                                                                                Descripción                                                                                               |   |   |   |   |   |
+|:-----------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|---|---|---|---|---|
+| Web Browser             | Interfaz con la que interactúa el usuario final. Permite acceder a la aplicación a través de un navegador web.                                                                                           |   |   |   |   |   |
+| Web Application (Flask) | Aplicación principal desarrollada con Flask, un framework ligero de Python. Actúa como el núcleo del sistema, gestionando la lógica, las solicitudes del usuario y la interacción con otros componentes. |   |   |   |   |   |
+| REST API                | Interfaz que permite la comunicación de la aplicación con sistemas externos y módulos específicos. Facilita el intercambio de datos entre componentes.                                                   |   |   |   |   |   |
+| Local Storage           | Sistema de almacenamiento local donde se guardan datos específicos, como configuraciones o archivos temporales.                                                                                          |   |   |   |   |   |
+| APP DATA (MariaDB)      | Base de datos MariaDB donde se almacenan los datos principales de la aplicación, como información de usuarios, registros y otros datos críticos.                                                         |   |   |   |   |   |
+| UVL Models              | Repositorio local de modelos UVL (archivos .uvl) que son gestionados por la aplicación. Permite el almacenamiento y recuperación de estos modelos.                                                       |   |   |   |   |   |
+| Open Science (Zenodo)   | Plataforma de almacenamiento externo conectada a través de una API REST. Permite subir y recuperar datos científicos en el repositorio Zenodo.                                                           |   |   |   |   |   |
+| AAFM (Flamapy)          | Integración con Flamapy, una herramienta externa utilizada para modelado de AAFM (Analytical Aspect Feature Models). Se accede a través de una API REST.                                                 |   |   |   |   |   |
+
+### Cambios en el proyecto
+
+#### 5-Select Backup Dataset (Dificultad:High)
+Esta funcionalidad permite realizar una copia de seguridad del dataset en un repositorio de GitHub. El sistema proporciona una interfaz intuitiva para seleccionar el conjunto de datos que se desea respaldar y, posteriormente, se realiza la subida automática al repositorio configurado. La integración con la API de GitHub asegura que el proceso sea seguro, eficiente y que los datos se almacenen correctamente.
+
+Los usuarios podrán definir el mensaje de commit, el nombre de la organización/dueño, repositorio y si es nuevo o existente, rama a la que se quiere subir, tipo de licencia, además  proporcionar un token de acceso y verificar que los archivos se han transferido con éxito. Esta funcionalidad es fundamental para garantizar la preservación y disponibilidad de los datos en caso de pérdida o fallos locales.
+  
+**Pasos principales del proceso:**
+Seleccionar el dataset que se desea respaldar.
+Proporcionar credenciales y configuración del repositorio en GitHub.
+Subir automáticamente el dataset al repositorio utilizando la API de GitHub.
+Notificar al usuario sobre el éxito o fallo del proceso.
+
+#### 14- Search Queries (Dificultad:High)
+La funcionalidad de búsqueda de modelos proporciona a los usuarios una herramienta para explorar y localizar modelos UVL dentro del sistema. La interfaz permite realizar consultas avanzadas mediante palabras claves, facilitando la búsqueda de modelos relevantes. Una vez encontrados, los usuarios podrán descargarlos directamente desde la plataforma.
+
+**Características clave:**
+Filtros avanzados: búsqueda por nombre
+Opción de descargar modelos específicos seleccionados por el usuario.
+Esto resulta útil para usuarios que trabajan en proyectos colaborativos o que necesitan acceder rápidamente a modelos específicos para reutilizarlos o analizarlos.
+
+
+
+#### 24- Download All Dataset (Dificultad: Media)
+Se implementará un botón específico que permite descargar todos los datasets del repositorio en todos los formato. Esta funcionalidad está orientada a usuarios que necesitan una copia completa de todos los modelos UVL o datos almacenados. El sistema comprimirá los archivos en un formato  para facilitar su transferencia y posterior acceso.
+
+
+**Funcionamiento:**
+El usuario hace clic en el botón “Download all Datasets!”.
+El sistema recopila todos los datasets del repositorio.
+Se genera automáticamente un archivo comprimido que incluye todos los dataset y los archivos en todos los formatos.
+El archivo se descarga en el dispositivo del usuario.
+Esta opción simplifica el acceso a grandes volúmenes de información y ahorra tiempo a los usuarios al evitar descargas individuales.
+
+
+#### 34- Dashboard (Dificultad: Media)
+La funcionalidad de Dashboard permite visualizar de manera gráfica distintas estadísticas relacionadas con los datasets de todo uvlhub y los datasets de el usuario logueado.
+Los dashboards están divididos en generales y de usuarios:
+
+**Generales:**
+Estadísticas generales.
+Número de datasets por autor.
+Número de descargas/visualicaciones por dataset .
+Número de descargas/visualiaciones en los últimos meses.
+De usuario: 
+Gráfico de tartas con las descargas/visualizaciones por cada dataset del usuario logueado. 
+Número de descargas/visualizaciones de datasets del usuario logueado en los últimos meses.
+
+**Caracterísiticas destacadas:** 
+Visualización mediante gráficos interactivos (tabla, barras, líneas y diagrama de tarta).
+Actualización en tiempo real de las métricas.
+
+#### 38- Remember My Password (Dificultad: Baja)
+La funcionalidad de restablecimiento de contraseña permite a los usuarios recuperar el acceso a su cuenta en caso de olvidar su contraseña. El proceso incluye un sistema seguro y automatizado que valida la identidad del usuario y genera una nueva contraseña.
+
+**Flujo del proceso:**
+El usuario hace clic en la opción “ Forgot your password?” en la interfaz de inicio de sesión.
+Se solicita el correo electrónico asociado a la cuenta del usuario.
+El sistema envía un correo electrónico con un enlace seguro para restablecer la contraseña.
+El usuario accede al enlace, establece una nueva contraseña y confirma el cambio.
+Se notifica al usuario que la contraseña ha sido restablecida con éxito.
+Esta funcionalidad mejora la experiencia del usuario y garantiza un proceso sencillo y seguro para recuperar el acceso a la plataforma.
+
+
+
+
 ## Visión Global del Proceso de Desarrollo
 
 El proceso de desarrollo seguido en este proyecto combina estrategias modernas de gestión del ciclo de vida del software con herramientas que promueven la colaboración. Este enfoque asegura un desarrollo ágil, organizado y escalable, desde la planificación inicial hasta la implementación de cambios en producción. A continuación, se describen los aspectos clave del proceso y su integración con las herramientas utilizadas.
