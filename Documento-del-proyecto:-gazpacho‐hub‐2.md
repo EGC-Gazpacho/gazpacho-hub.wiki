@@ -457,13 +457,13 @@ Modificar una gráfica de tipo donut en el dashboard del proyecto por una gráfi
 ## Conclusiones y Trabajo Futuro  
 
 ### Conclusiones  
-El desarrollo del proyecto ha permitido implementar una aplicación web funcional que cumple con las funcionalidades solicitadas.
+El desarrollo del proyecto ha permitido a todos los miembros del grupo implementar su WorkItem en UVLHUB cumpliendo con las funcionalidades solicitadas, y siguiendo procesos de integración continua y despliegue continuo.
 
 A lo largo del proceso, se ha aplicado una metodología ágil, con especial énfasis en la gestión de cambios y la calidad del código mediante el uso de herramientas como Git, pytest y sistemas CI/CD, garantizando la fiabilidad y mantenibilidad del sistema.  
 
 ### Trabajo Futuro  
 
-Aunque el sistema desarrollado cubre los objetivos planteados, existen varias áreas de mejora y ampliación que pueden considerarse para el próximo curso:  
+Aunque la implementación de nuestro Work Items cubre los objetivos planteados, existen varias áreas de mejora y ampliación que pueden considerarse para el próximo curso:  
 
 #### 1. Búsqueda avanzada de modelos  
 - Incorporar filtros adicionales en la funcionalidad de búsqueda, como el tamaño del archivo, la fecha de creación o etiquetas personalizadas, mejorando la experiencia del usuario.  
@@ -486,5 +486,5 @@ Aunque el sistema desarrollado cubre los objetivos planteados, existen varias á
 - Explorar integraciones con herramientas populares en el ámbito de la ciencia abierta y el análisis de datos.  
 
 ### Conclusión Final  
-El sistema entregado establece una base sólida para la gestión de modelos UVL y fomenta la colaboración científica. Las mejoras propuestas ofrecen una hoja de ruta clara para evolucionar la plataforma hacia un sistema más robusto, versátil y centrado en el usuario.
+El sistema entregado establece una base sólida para la gestión de modelos UVL. Las mejoras propuestas ofrecen una hoja de ruta clara para evolucionar la plataforma hacia un sistema más robusto y versátil, además al haber seguidos unos estándares y criterios en el caso de que un nuevo desarrollador tenga que integrarse en el equipo o simplemente alguien quiera ver como ha evolucionado el proyecto, podrá hacerlo de una manera más asequible.
 
