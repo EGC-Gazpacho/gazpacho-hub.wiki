@@ -6,7 +6,7 @@
 |---------------------------------|--------------|--------------|
 | Andrés Martínez Reviriego       | 17478255A    | andmarrev    |
 | Francisco Javier Calderoón Rodríguez | 78233219F | fracalrod3   |
-| Hugo Borrego Angulo             | hugborang    | Borrego Angulo|
+| Hugo Borrego Angulo             | 53348457A   | hugborang |
 | Iván Ramírez Lara               | 77852382G    | ivaramlar    |
 | Javier Rodríguez Reina          | 30282701G    | javrodrei    |
 | Juan Antonio González Lucena    | 77863099A    | juagonluc1   |
