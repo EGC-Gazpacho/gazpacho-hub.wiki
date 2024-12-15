@@ -13,7 +13,7 @@ Ramírez Lara, Iván
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
 | Abouri, Mohamed  | HH    | 32      |  987  |  ZZ  |   6  | **11-Advanced Filtering:** Opciones avanzadas de búsqueda de Datasets|
 | Cabello Ranea, Rafael  | HH    | 33     |  16909  |  ZZ  |   18   | **9-Create Communities:** Crear, unirse y ver comunidades de usuarios |
-| Calderón Rodríguez, Francisco Javier | 39    | 39    |   1803    | 14   |   2   | **31-Rate Datasets:** Puntuar Datasets y ver la puntuación |
+| Calderón Rodríguez, Francisco Javier | 39    | 91    |   1803    | 14   |   2   | **31-Rate Datasets:** Puntuar Datasets y ver la puntuación |
 | González Lucena, Juan Antonio  | 20    | 15      | 602  | 9   |   2   | **41-View User Profile:** Ver datasets subidos por los usuarios |
 | Ramírez Lara, Iván  | HH    | 32      | 1235  | ZZ   | 7     | **29-Download In different Formats:** Descargar cada Dataset en diferentes formatos  |
 | TOTAL              | 59   |   203   | 21536 | 23  |   35  | N/A |
