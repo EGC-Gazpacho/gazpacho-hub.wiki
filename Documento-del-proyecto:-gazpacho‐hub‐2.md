@@ -1,7 +1,7 @@
 # Gazpacho-hub
-Grupo 2
-Curso escolar: 2024/2025
-Asignatura: Evolución y gestión de la configuración
+Grupo 2  
+Curso escolar: 2024/2025  
+Asignatura: Evolución y gestión de la configuración  
 ## Miembros del grupo:
 Borrego Angulo, Hugo
 Duque Colete, Rafael
@@ -11,11 +11,11 @@ Romero Sánchez, Rúben
 ## Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |     Work Item     |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
-| Borrego Angulo, Hugo  | HH    | XX      | YY  | ZZ   | II     | **24-Download all datasets:** crear botón para descargar todos los datasets del respositorio|
-| Duque Colete, Rafael  | HH    | XX      | YY  | ZZ   | II     | **5-Select backup database:** realizar backup del dataset a github |
-| Martínez Reviriego, Andrés | HH    | XX      | YY  | ZZ   | II     | **14-Search queries:** explorar modelos y poder descargarlos |
-| Rodríguez Reina, Javier  | HH    | XX      | YY  | ZZ   | II     | **34-Dashboard:** mostrar estadísticas de datasets y usuarios |
-| Romero Sánchez, Rúben  | HH    | XX      | YY  | ZZ   | II     | **38-Remember my password:** restablecer la contraseña del usuario  |
+| Borrego Angulo, Hugo  | HH    | 13      | 352  | 8   | 3    | **24-Download all datasets:** crear botón para descargar todos los datasets del respositorio|
+| Duque Colete, Rafael  | HH    | 120     | 6376  | 43   | 9     | **5-Select backup database:** realizar backup del dataset a github |
+| Martínez Reviriego, Andrés | HH    | 43      | 3,150  | ZZ   | 5     | **14-Search queries:** explorar modelos y poder descargarlos |
+| Rodríguez Reina, Javier  | HH    | 51      | 3041  | ZZ   | 7     | **34-Dashboard:** mostrar estadísticas de datasets y usuarios |
+| Romero Sánchez, Rúben  | HH    | 12      | 667  | ZZ   | 4     | **38-Remember my password:** restablecer la contraseña del usuario  |
 | TOTAL              | tHH   | tXX     | tYY | tZZ  | tII    | N/A |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
@@ -31,6 +31,52 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 El equipo gazpacho-hub-2 se ha integrado con el equipo gazpacho-hub-1 utilizando el mismo repositorio y compartiendo el acta fundacional para así realizar un proyecto más completo, aspirando a la máxima nota posible y aprendiendo los métodos de integración y despliegue continuo en un entorno más complejo.
 
 # Resumen ejecutivo
+
+El presente proyecto ha consistido en el desarrollo e implementación de mejoras funcionales, técnicas y organizativas en la plataforma UVLHub, con el objetivo de optimizar su operatividad y alinearla con estándares modernos de desarrollo de software. Este esfuerzo se ha enfocado en integrar nuevas capacidades funcionales, establecer un proceso eficiente de gestión del cambio y emplear prácticas avanzadas de despliegue continuo e integración continua para garantizar la calidad del producto.
+### Objetivos del Proyecto
+Los objetivos principales de este proyecto incluyeron:
+Desarrollar funcionalidades clave que respondan a las necesidades de los usuarios de UVLHub, incluyendo la descarga masiva de datos, la gestión de bases de datos de respaldo, búsquedas avanzadas, un panel de control intuitivo y una experiencia de usuario mejorada en el restablecimiento de contraseñas.
+Implementar un proceso estructurado de gestión del cambio, basado en la clasificación y priorización de issues, para asegurar una entrega eficiente y transparente.
+Optimizar el flujo de trabajo del equipo mediante herramientas de integración continua, despliegue automatizado y pruebas exhaustivas, utilizando tecnologías como Docker, Vagrant y GitHub Actions.
+### Implementación de Funcionalidades
+Se desarrollaron cinco work items principales que fortalecen las capacidades de UVLHub:
+**Download All Datasets:** Una funcionalidad que permite descargar todos los conjuntos de datos disponibles con un solo clic, optimizando la experiencia del usuario en la extracción de grandes volúmenes de datos.
+**Select Backup Database:** Un módulo que facilita la selección y gestión de bases de datos de respaldo, aumentando la seguridad y confiabilidad de la información almacenada.
+**Search Queries:** Un motor de búsqueda avanzada que permite realizar consultas de modelos de forma eficiente, mejorando el acceso a información específica.
+**Dashboard:** Un panel de control interactivo que proporciona métricas clave y datos relevantes a los usuarios, diseñado con un enfoque en claridad visual y usabilidad.
+**Remember My Password:** Una funcionalidad que permite restablecer la contraseña de un usuario en el caso de haberla olvidado, a través de un mensaje de correo electrónico.
+### Gestión del Cambio y Estrategia de Trabajo
+El éxito del proyecto fue posible gracias a un sólido enfoque en la gestión del cambio. Este enfoque se basó en:
+**Taxonomía de issues:** Se estableció una clasificación de issues en Work Items (WI) e incidencias. Los WI representan mejoras planificadas, mientras que las incidencias corresponden a problemas imprevistos o defectos detectados.
+**Prioridades claras:** Los WI e incidencias se priorizaron en niveles (High, Medium y Low) según su impacto y urgencia, garantizando que las tareas críticas recibieran atención inmediata.
+**Flujo de trabajo definido:** Cada issue pasó por los estados de Todo, In Progress, In Review y Done, lo que permitió un seguimiento eficiente mediante herramientas como Jira o Trello.
+Adicionalmente, se adoptó una estrategia de ramificación basada en una desviación de Gitflow para el desarrollo, utilizando ramas como main, develop, feature y actas. Esto garantizó una integración ordenada de nuevas características y un historial de cambios claro.
+### Automatización y Calidad del Código
+Para mantener altos estándares de calidad, se integraron pruebas automatizadas y workflows de integración continua:
+#### Pruebas Automatizadas:
+**Unitarias:** Validaron funciones y métodos individuales utilizando pytest.
+**Integración:** Comprobaron la interacción entre diferentes módulos y servicios externos.
+**Interfaz:** Simularon interacciones de usuarios con Selenium para verificar la funcionalidad visual.
+**Rendimiento:** Usando Locust, se evaluó la capacidad de la plataforma para manejar múltiples usuarios simultáneos.
+#### Workflows de GitHub Actions:
+**Tests:** Automatizaron pruebas unitarias e integración, configurando el entorno y ejecutando verificaciones automáticamente.
+**Lint:** Aseguraron la calidad del código Python mediante análisis con Flake8.
+**Validación de commits:** Aplicaron políticas claras de mensajes de commit para mantener la coherencia en el historial de cambios.
+**Aprobación de PRs:** Facilitaron la integración controlada de nuevas características a través de un sistema de revisiones automatizado y humano.
+### Despliegue Continuo
+El despliegue del proyecto se realizó empleando Docker y Vagrant, que permitieron automatizar y estandarizar el proceso:
+#### Docker:
+Se construyeron y publicaron imágenes en Docker Hub, etiquetadas con versiones específicas.
+La imagen incluía configuraciones para dependencias, puertos expuestos y eliminación de cachés, garantizando un entorno limpio y optimizado para producción.
+#### Vagrant:
+Configuró máquinas virtuales para pruebas y despliegues, utilizando VirtualBox y Ansible para aprovisionar servicios esenciales.
+Automatizó la creación de entornos consistentes, asegurando que las versiones de desarrollo y producción fueran equivalentes.
+### Beneficios del Proyecto
+Los resultados alcanzados ofrecen múltiples beneficios:
+**Mejora en la experiencia del usuario:** Las funcionalidades implementadas optimizan procesos clave, como la gestión de datos y la autenticación.
+**Aumento de la confiabilidad:** La integración de herramientas avanzadas y un flujo de trabajo estructurado garantizan un producto final estable y seguro.
+**Escalabilidad y sostenibilidad:** El uso de Docker y Vagrant facilita la expansión del proyecto y reduce el tiempo de configuración para nuevos desarrolladores.
+
 
 ## Descripción del sistema
 
@@ -211,6 +257,7 @@ Cuando develop está listo para un lanzamiento, se crea un PR para fusionar los 
 Se etiquetan los cambios con un número de versión, como v1.2.1.
 
 Despliegue en Producción:
+
 
 Los cambios en main activan un workflow de entrega continua, implementando el repositorio actualizado en producción.
 
