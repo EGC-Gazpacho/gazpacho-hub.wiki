@@ -453,3 +453,38 @@ Modificar una gráfica de tipo donut en el dashboard del proyecto por una gráfi
 13. **Cerrar el issue**
 
     Una vez confirmado el despliegue exitoso, mover la tarea a la columna Done en el tablero del proyecto.
+
+## Conclusiones y Trabajo Futuro  
+
+### Conclusiones  
+El desarrollo del proyecto ha permitido implementar una aplicación web funcional que cumple con las funcionalidades solicitadas.
+
+A lo largo del proceso, se ha aplicado una metodología ágil, con especial énfasis en la gestión de cambios y la calidad del código mediante el uso de herramientas como Git, pytest y sistemas CI/CD, garantizando la fiabilidad y mantenibilidad del sistema.  
+
+### Trabajo Futuro  
+
+Aunque el sistema desarrollado cubre los objetivos planteados, existen varias áreas de mejora y ampliación que pueden considerarse para el próximo curso:  
+
+#### 1. Búsqueda avanzada de modelos  
+- Incorporar filtros adicionales en la funcionalidad de búsqueda, como el tamaño del archivo, la fecha de creación o etiquetas personalizadas, mejorando la experiencia del usuario.  
+- Optimizar la búsqueda mediante el uso de índices más avanzados.  
+
+#### 2. Seguridad y privacidad  
+- Mejorar la autenticación y autorización de los usuarios. 
+- Garantizar la privacidad de los datos de los usuarios mediante políticas más estrictas de almacenamiento y manejo de información.  
+
+#### 3. Mejoras en el rendimiento  
+- Optimizar el tiempo de respuesta del sistema para consultas frecuentes.  
+- Evaluar y escalar la infraestructura del servidor para soportar un mayor volumen de usuarios concurrentes.  
+
+#### 4. Documentación y usabilidad  
+- Mejorar la documentación técnica y de usuario para facilitar la adopción del sistema por parte de nuevos desarrolladores y usuarios.  
+- Realizar estudios de usabilidad para identificar áreas de mejora en la interfaz gráfica.  
+
+#### 5. Integración con nuevas herramientas  
+- Extender la compatibilidad del sistema con otros formatos de modelado de características.  
+- Explorar integraciones con herramientas populares en el ámbito de la ciencia abierta y el análisis de datos.  
+
+### Conclusión Final  
+El sistema entregado establece una base sólida para la gestión de modelos UVL y fomenta la colaboración científica. Las mejoras propuestas ofrecen una hoja de ruta clara para evolucionar la plataforma hacia un sistema más robusto, versátil y centrado en el usuario.
+
