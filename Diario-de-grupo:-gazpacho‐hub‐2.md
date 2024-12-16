@@ -28,7 +28,7 @@
 
 ### **ACTA 2024-01**
 **Fecha:** 20 de octubre de 2024  
-**Asistentes:** Hugo, Rafael, Andrés, Javier, Rúben  
+**Asistentes:** Hugo, Rafael, Andrés, Javier, Rubén  
 **Duración:** 1h 30m aproximadamente  
 
 #### Criterios definidos:
@@ -76,7 +76,7 @@
 
 ### **ACTA 2024-02**
 **Fecha:** 26 de octubre de 2024  
-**Asistentes:** Hugo, Rafael, Andrés, Javier, Rúben  
+**Asistentes:** Hugo, Rafael, Andrés, Javier, Rubén  
 **Duración:** 1h 15m aproximadamente  
 
 #### Objetivo:
@@ -93,7 +93,7 @@ Revisar posibles problemas relacionados con el entorno de ejecución y desarroll
 
 ### **ACTA 2024-03**
 **Fecha:** 9 de noviembre de 2024  
-**Asistentes:** Hugo, Rafael, Andrés, Javier, Rúben  
+**Asistentes:** Hugo, Rafael, Andrés, Javier, Rubén  
 **Duración:** 1h  
 
 #### Objetivo:
@@ -112,7 +112,7 @@ Evaluar el avance del proyecto y cumplimiento de políticas previas.
 
 ### **ACTA 2024-04**
 **Fecha:** 13 de noviembre de 2024  
-**Asistentes:** Hugo, Rafael, Andrés, Javier, Rúben  
+**Asistentes:** Hugo, Rafael, Andrés, Javier, Rubén  
 **Duración:** 2h  
 
 #### Objetivo:
@@ -132,7 +132,7 @@ Valorar el feedback recibido por el tutor y coordinar con el otro grupo para mej
 
 ### **ACTA 2024-05**
 **Fecha:** 30 de noviembre de 2024  
-**Asistentes:** Hugo, Rafael, Andrés, Javier, Rúben  
+**Asistentes:** Hugo, Rafael, Andrés, Javier, Rubén  
 **Duración:** 40m  
 
 #### Objetivo:
@@ -150,7 +150,7 @@ Revisar el estado actual del proyecto y feedback recibido.
 
 ### **ACTA 2024-06**
 **Fecha:** 14 de diciembre de 2024  
-**Asistentes:** Hugo, Rafael, Andrés, Javier, Rúben  
+**Asistentes:** Hugo, Rafael, Andrés, Javier, Rubén  
 **Duración:** 2h 10m  
 
 #### Objetivo:
@@ -166,7 +166,7 @@ Revisar documentación y preparar el M3 para su entrega.
 
 ### **ACTA 2024-07**
 **Fecha:** 15 de diciembre de 2024  
-**Asistentes:** Hugo, Rafael, Andrés, Javier, Rúben  
+**Asistentes:** Hugo, Rafael, Andrés, Javier, Rubén  
 **Duración:** 3h 20m  
 
 #### Objetivo:
