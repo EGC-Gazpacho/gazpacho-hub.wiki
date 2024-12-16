@@ -12,11 +12,11 @@ Ramírez Lara, Iván
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |     Work Item     |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
 | Abouri, Mohamed  | 35    | 32      |  1235  |  44  |   6  | **11-Advanced Filtering:** Opciones avanzadas de búsqueda de Datasets|
-| Cabello Ranea, Rafael  | HH    | 33     |  16909  |  ZZ  |   18   | **9-Create Communities:** Crear, unirse y ver comunidades de usuarios |
+| Cabello Ranea, Rafael  | 64    | 33     |  16909  |  ZZ  |   18   | **9-Create Communities:** Crear, unirse y ver comunidades de usuarios |
 | Calderón Rodríguez, Francisco Javier | 39    | 91    |   1803    | 14   |   2   | **31-Rate Datasets:** Puntuar Datasets y ver la puntuación |
 | González Lucena, Juan Antonio  | 20    | 15      | 602  | 9   |   2   | **41-View User Profile:** Ver datasets subidos por los usuarios |
 | Ramírez Lara, Iván  | 32,80    | 32      | 1235  | 11   | 7     | **29-Download In different Formats:** Descargar cada Dataset en diferentes formatos  |
-| TOTAL              | 91,80   |   203   | 21536 | 24  |   35  | N/A |
+| TOTAL              | 155,8   |   203   | 21536 | 24  |   35  | N/A |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
