@@ -169,6 +169,9 @@ Proporcionar credenciales y configuración del repositorio en GitHub.
 Subir automáticamente el dataset al repositorio utilizando la API de GitHub.
 Notificar al usuario sobre el éxito o fallo del proceso.
 
+![image](https://github.com/user-attachments/assets/adb39337-1ba0-435c-92ec-3e35fbfe074a)
+
+
 #### 14- Search Queries (Dificultad:High)
 La funcionalidad de búsqueda de modelos proporciona a los usuarios una herramienta para explorar y localizar modelos UVL dentro del sistema. La interfaz permite realizar consultas avanzadas mediante palabras claves, facilitando la búsqueda de modelos relevantes. Una vez encontrados, los usuarios podrán descargarlos directamente desde la plataforma.
 
@@ -177,6 +180,7 @@ Filtros avanzados: búsqueda por nombre
 Opción de descargar modelos específicos seleccionados por el usuario.
 Esto resulta útil para usuarios que trabajan en proyectos colaborativos o que necesitan acceder rápidamente a modelos específicos para reutilizarlos o analizarlos.
 
+![image](https://github.com/user-attachments/assets/48f16e02-ee0f-4f2c-96a2-cebfe130bbcf)
 
 
 #### 24- Download All Dataset (Dificultad: Media)
@@ -189,6 +193,8 @@ El sistema recopila todos los datasets del repositorio.
 Se genera automáticamente un archivo comprimido que incluye todos los dataset y los archivos en todos los formatos.
 El archivo se descarga en el dispositivo del usuario.
 Esta opción simplifica el acceso a grandes volúmenes de información y ahorra tiempo a los usuarios al evitar descargas individuales.
+
+![image](https://github.com/user-attachments/assets/599a0ad7-37df-4340-b8dc-e2c32f191db1)
 
 
 #### 34- Dashboard (Dificultad: Media)
@@ -211,6 +217,9 @@ Actualización en tiempo real de las métricas.
 
 **Nota importante:** Los seeder iniciales no tienen ni descargas ni visualizaciones asociadas a los datasets por lo que no muestran datos en las gráficas. Para que aparezcan deben descargarse o visualizarse algunos datasests. 
 
+![image](https://github.com/user-attachments/assets/1f78bb1b-6789-4b14-a11c-078a056d4123)
+
+
 #### 38- Remember My Password (Dificultad: Baja)
 La funcionalidad de restablecimiento de contraseña permite a los usuarios recuperar el acceso a su cuenta en caso de olvidar su contraseña. El proceso incluye un sistema seguro y automatizado que valida la identidad del usuario y genera una nueva contraseña.
 
@@ -222,6 +231,8 @@ El usuario accede al enlace, establece una nueva contraseña y confirma el cambi
 Se notifica al usuario que la contraseña ha sido restablecida con éxito.
 Esta funcionalidad mejora la experiencia del usuario y garantiza un proceso sencillo y seguro para recuperar el acceso a la plataforma.
 
+![image](https://github.com/user-attachments/assets/c90ddb2a-23d5-45fb-af85-66ad25aed2e7)
+![image](https://github.com/user-attachments/assets/4b79414c-8860-4b68-a4ef-51d786d6aa7e)
 
 
 
