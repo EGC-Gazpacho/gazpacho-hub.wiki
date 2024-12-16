@@ -20,7 +20,7 @@ Romero Sánchez, Rubén
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-* **Horas:** número de horas empleadas en el proyecto
+* **Horas:** número de horas empleadas en el proyecto (en nuestro proyecto el trabajo en horas ha sido equilibrado entre los miembros del equipo)
 * **Commits:** solo contar los commits hechos por miembros del equipo, no lo commits previos
 * **LoC (líneas de código):** solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
 * **Test:** solo contar los test realizados por el equipo nuevos
