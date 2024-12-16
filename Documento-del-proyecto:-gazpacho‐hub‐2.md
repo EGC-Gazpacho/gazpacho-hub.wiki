@@ -194,7 +194,9 @@ Se genera automáticamente un archivo comprimido que incluye todos los dataset y
 El archivo se descarga en el dispositivo del usuario.
 Esta opción simplifica el acceso a grandes volúmenes de información y ahorra tiempo a los usuarios al evitar descargas individuales.
 
-![image](https://github.com/user-attachments/assets/599a0ad7-37df-4340-b8dc-e2c32f191db1)
+![image](https://github.com/user-attachments/assets/48dfa592-55e1-4274-a2d8-6ba472e44468)
+![image](https://github.com/user-attachments/assets/2e4fd17f-6e3f-4d99-a3f8-9794d19ee792)
+
 
 
 #### 34- Dashboard (Dificultad: Media)
