@@ -10,7 +10,7 @@
 - Duque Colete, Rafael  
 - Martínez Reviriego, Andrés  
 - Rodríguez Reina, Javier  
-- Romero Sánchez, Rúben  
+- Romero Sánchez, Rubén  
 
 ## Resumen de reuniones
 
