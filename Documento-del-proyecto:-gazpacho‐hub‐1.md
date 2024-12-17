@@ -347,8 +347,9 @@ Herramientas Principales y Versiones Usadas:
 
 A continuación, se detallan los pasos a seguir para configurar y ejecutar el sistema tanto en un entorno local como en los subsistemas relacionado.
 En este proyecto, hemos utilizado Visual Studio Code (como el entorno de desarrollo principal. Visual Studio Code es un editor de código fuente ligero y potente que ofrece soporte para una gran variedad de lenguajes y herramientas, lo que facilita la integración con otras tecnologías y flujos de trabajo, como Git, Docker y herramientas de CI/CD.   
+
 VSCode se ha configurado con varias extensiones y características clave que han optimizado el flujo de trabajo del equipo de desarrollo, tales como:
-Extensiones de Python: Para facilitar la escritura, depuración y ejecución de scripts Python( como Docker, Flake8…).
+Extensiones de Python: Para facilitar la escritura, depuración y ejecución de scripts Python( como Docker, Flake8…).   
 Git y GitHub: Facilita el uso de servicios como Git y GitHub para gestionar el control de versiones de manera eficiente, realizar commits, pull requests y gestionar ramas.   
 
 
