@@ -156,70 +156,63 @@ Cada repositorio tiene un módulo específico en UVLHub que gestiona la comunica
 | Open Science (Zenodo)   | Plataforma de almacenamiento externo conectada a través de una API REST. Permite subir y recuperar datos científicos en el repositorio Zenodo.                                                           |
 | AAFM (Flamapy)          | Integración con Flamapy, una herramienta externa utilizada para modelado de AAFM (Analytical Aspect Feature Models). Se accede a través de una API REST.                                                 |   |   |   |   |   |
 
+
+
+
 ### Cambios en el proyecto
+
+
 
 #### 9-Create Communities (Dificultad:High)
 Esta funcionalidad permite crear una comunidad a la que podrán unirse otros usuarios. El sistema proporciona una interfaz intuitiva para unirse y abandonar dicha comunidad, así como visualizar los datasets a los que están asociadas.
+
   
 **Flujo del proceso (Creación/Unión):**
 
 El usuario accede con su cuenta.
-
 En la opción "Explore Communities" se observa qué comunidades han sido creadas.
-
 El usuario pulsa el botón "Create New Community" para crear una nueva comunidad, o el nombre de una previamente creada.
-
 En caso de una ya creada, pulsa entonces el botón "Join Community" para unirse o "Leave Community" para abandonarla.
-
 En caso de una nueva, se habrá de introducir Nombre, Descripción y Tipo de Comunidad, y pulsar "Save Community".
+
 
 **Flujo del proceso (Gestión):**
 
 El usuario accede con su cuenta.
-
 En la opción "My Communities" se observa de qué comunidades forma parte el usuario.
-
 Para gestionar la comunidad, el usuario dispone de tres botones: "Administrate Community", Administrar Comunidad; "Edit Community", Editar Comunidad; y "Delete Community", Eliminar Comunidad.
-
 Administar Comunidad nos permite eliminar miembros o hacerlos administradores.
-
 Editar Comunidad nos permite cambiar el nombre y la descripción de esta.
-
 Eliminar Comunidad nos permite eliminarla.
 
 
-#### 9-Advanced Filtering (Dificultad:High)
 
+#### 9-Advanced Filtering (Dificultad:High)
 La funcionalidad de filtrado avanzado permite a los usuarios ser más concretos en la búsqueda de conjuntos de datos, especificando título, descripción, autores, etiquetas, archivos, tipo de publicación, número de características, número de productos, etc.
 
 
 **Flujo del proceso:**
 
 El usuario accede con su cuenta.
-
 El usuario accede al menú "Explore".
-
 En las barras de búsqueda de la derecha, indica las opciones pertinentes de filtrado.
-
 La página se actualiza, filtrando la selección elegida por el usuario.
+
 
 
 #### 31- Rate Datasets (Dificultad: Media)
 Para la funcionalidad de puntuar conjuntos de datos se implementará una serie de estrellas que permitirá a los usuarios asignar puntuaciones a los Datasets, así como visualizar la media de las puntuaciones asignadas por todos los usuarios.
 
+
 **Flujo del Proceso:**
 
 El usuario accede con su cuenta.
-
 En "Home" y "Explore", se observa la puntuación en cada Dataset.
-
 El usuario accede a la visualización de un Dataset (botón "view dataset").
-
 El usuario pulsa, de la selección de la derecha, la estrella de 1 a 5.
-
 El usuario pulsa el botón "Rate".
-
 La página se actualiza para visualizar la nueva media.
+
 
 
 #### 29-Download In Different Formats (Dificultad: Media)
@@ -228,23 +221,20 @@ La funcionalidad de descarga en diferentes formatos permite a los usuarios desca
 **Flujo del proceso:**
 
 El usuario busca un conjunto de datos concreto.
-
 El usuario accede a la visualización de un Dataset (botón "view dataset").
-
 El usuario pulsa el botón "Download in .xml", "Download in .yaml", ó "Download in .json".
-
 Se descarga un archivo comprimido que contiene el conjunto de datos en el formato indicado.
+
 
 
 #### 41-View User Profile (Dificultad: Baja)
 La funcionalidad de ver perfil de usuario permite al usuario observar qué conjuntos de datos ha subido cada usuario.
 
+
 **Flujo del Proceso:** 
 
 El usuario accede con su cuenta.
-
 El usuario accede a la opción "List of users".
-
 En pantalla podrá visualizar todos los usuarios del sistema y qué datasets o conjuntos de datos han subido a la plataforma.
 
 
