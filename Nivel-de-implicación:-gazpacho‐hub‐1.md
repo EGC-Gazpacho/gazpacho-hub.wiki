@@ -21,3 +21,8 @@ El compañero Rafael, al haber hecho un esfuerzo extra en mejorar la integració
 Sin embargo, a pesar de este buen desempeño general, consideramos que podríamos habernos esforzado un poco más en algunos aspectos. Esto incluye una mayor compromiso con las estrategias de commits y ramificación.
 
 Gracias a este proyecto, nos vemos más capaces de usar estrategias de equipo en lugar de tropa, ya que hemos podido mejorar en la planificación de los work items, así como alcanzar ciertas metas a la hora de comunicarnos entre nosotros y en general con otros integrantes de un equipo de desarrollo.
+
+## Enlaces de interés:
+
+Despliegue: https://gazpacho-hub.onrender.com   
+Docker: https://hub.docker.com/r/rafcabran/gazpachohub
