@@ -258,82 +258,77 @@ Para gestionar de manera efectiva los cambios y colaboraciones, se ha adoptado u
 
 ### Herramientas Utilizadas
 
-El proceso de desarrollo se apoya en GitHub como plataforma central para la colaboración, el control de versiones y la automatización de tareas. Las principales herramientas y prácticas implementadas incluyen:
+El proceso de desarrollo se apoya en GitHub como plataforma central para la colaboración, el control de versiones y la automatización de tareas. Las principales herramientas y prácticas implementadas incluyen:   
 
-**GitHub Issues:** Sirven para planificar, priorizar y documentar las tareas del proyecto. Cada issue representa un elemento de trabajo, como una nueva funcionalidad, realización de tests, corrección de errores o tarea de documentación.
+**GitHub Issues:** Sirven para planificar, priorizar y documentar las tareas del proyecto. Cada issue representa un elemento de trabajo, como una nueva funcionalidad, realización de tests, corrección de errores o tarea de documentación.   
 
-**Proyectos de GitHub:** Se han utilizado tableros de proyectos para organizar y visualizar el flujo de trabajo. Estos tableros permiten clasificar las tareas en columnas como "Pendiente", "En Progreso" y "Terminado", facilitando la gestión de prioridades y el seguimiento del progreso.
+**Proyectos de GitHub:** Se han utilizado tableros de proyectos para organizar y visualizar el flujo de trabajo. Estos tableros permiten clasificar las tareas en columnas como "Pendiente", "En Progreso" y "Terminado", facilitando la gestión de prioridades y el seguimiento del progreso.   
 
-**GitHub Workflows:** Automatizan procesos clave, como la integración continua (CI), la entrega continua (CD) y la ejecución de pruebas. Los workflows también verifican la calidad del código y aseguran que se cumplan los estándares del proyecto.
+**GitHub Workflows:** Automatizan procesos clave, como la integración continua (CI), la entrega continua (CD) y la ejecución de pruebas. Los workflows también verifican la calidad del código y aseguran que se cumplan los estándares del proyecto.   
 
-Ciclo de Vida de un Cambio: De la Propuesta a la Producción
+Ciclo de Vida de un Cambio: De la Propuesta a la Producción.   
+Para ilustrar el ciclo de vida del desarrollo, se presenta el siguiente ejemplo de un cambio propuesto al sistema:   
+Cambio Propuesto: Borrar un workflow sin utilizar de DockerHub, ya que había dos y uno era redundante.   
 
-Para ilustrar el ciclo de vida del desarrollo, se presenta el siguiente ejemplo de un cambio propuesto al sistema:
-
-Cambio Propuesto: Borrar un workflow sin utilizar de DockerHub, ya que había dos y uno era redundante.
 
 Planificación y Creación del Issue:
 
-Se crea un issue en GitHub titulado "Eliminar workflow redundante de DockerHub". La descripción incluye el motivo del cambio y los pasos previstos para ejecutarlo.
+Se crea un issue en GitHub titulado "Eliminar workflow redundante de DockerHub". La descripción incluye el motivo del cambio y los pasos previstos para ejecutarlo.   
+El issue se prioriza y se asigna al desarrollador encargado.   
 
-El issue se prioriza y se asigna al desarrollador encargado.
 
 Creación de la Rama Feature:
 
-A partir de la rama develop, se crea una nueva rama feature llamada feature/remove-dockerhub-workflow.
+A partir de la rama develop, se crea una nueva rama feature llamada feature/remove-dockerhub-workflow.   
+La rama está vinculada al issue correspondiente, asegurando trazabilidad.   
 
-La rama está vinculada al issue correspondiente, asegurando trazabilidad.
 
 Desarrollo:
 
-En la rama feature, se elimina el archivo de configuración del workflow redundante.
+En la rama feature, se elimina el archivo de configuración del workflow redundante.   
 
 Se realiza un commit descriptivo, como:
+"chore: eliminar workflow redundante de DockerHub."
 
-chore: eliminar workflow redundante de DockerHub.
 
 Pruebas:
 
-Se ejecutan pruebas para garantizar que el sistema sigue funcionando correctamente sin el workflow eliminado.
+Se ejecutan pruebas para garantizar que el sistema sigue funcionando correctamente sin el workflow eliminado.   
+Los workflows restantes son validados para confirmar que continúan operativos.   
 
-Los workflows restantes son validados para confirmar que continúan operativos.
 
 Revisión de Código:
 
-Se crea un pull request (PR) para fusionar la rama feature en develop.
+Se crea un pull request (PR) para fusionar la rama feature en develop.   
+El equipo revisa el PR, asegurándose de que el archivo correcto haya sido eliminado y que no existan impactos negativos.   
 
-El equipo revisa el PR, asegurándose de que el archivo correcto haya sido eliminado y que no existan impactos negativos.
 
 Integración en Develop:
 
-Después de aprobar el PR, los cambios se fusionan en develop. Esto dispara un workflow que valida el estado del repositorio tras el cambio.
-
+Después de aprobar el PR, los cambios se fusionan en develop. Esto dispara un workflow que valida el estado del repositorio tras el cambio.   
 Preparación para Producción:
+Cuando develop está listo para un lanzamiento, se crea un PR para fusionar los cambios en main.   
+Se etiquetan los cambios con un número de versión, como v1.2.1.   
 
-Cuando develop está listo para un lanzamiento, se crea un PR para fusionar los cambios en main.
-
-Se etiquetan los cambios con un número de versión, como v1.2.1.
 
 Despliegue en Producción:
 
-
-Los cambios en main activan un workflow de entrega continua, implementando el repositorio actualizado en producción.
-
-Se verifica en el entorno de producción que el workflow redundante ya no esté presente y que el sistema funcione correctamente.
+Los cambios en main activan un workflow de entrega continua, implementando el repositorio actualizado en producción.   
+Se verifica en el entorno de producción que el workflow redundante ya no esté presente y que el sistema funcione correctamente.   
 
 
 
 ## Entorno de desarrollo 
 
-En el desarrollo de proyectos de software modernos, es crucial adoptar un enfoque estructurado y ágil que garantice no solo la calidad del producto final, sino también la eficiencia en el proceso de desarrollo y la facilidad para mantener y escalar el sistema. Este enfoque debe incluir una correcta configuración de entornos de desarrollo, una gestión adecuada de versiones y una integración y despliegue continuo (CI/CD) bien definida. En nuestro proyecto de gestión de alquileres de pisos, hemos implementado estas prácticas y herramientas para asegurar una alta disponibilidad, rendimiento y consistencia en todas las fases del ciclo de vida del desarrollo, desde el código inicial hasta el despliegue final en producción.
+En el desarrollo de proyectos de software modernos, es crucial adoptar un enfoque estructurado y ágil que garantice no solo la calidad del producto final, sino también la eficiencia en el proceso de desarrollo y la facilidad para mantener y escalar el sistema. Este enfoque debe incluir una correcta configuración de entornos de desarrollo, una gestión adecuada de versiones y una integración y despliegue continuo (CI/CD) bien definida. En nuestro proyecto de gestión de alquileres de pisos, hemos implementado estas prácticas y herramientas para asegurar una alta disponibilidad, rendimiento y consistencia en todas las fases del ciclo de vida del desarrollo, desde el código inicial hasta el despliegue final en producción.   
 
-Para alcanzar estos objetivos, hemos utilizado tecnologías modernas que permiten una integración fluida entre los diferentes módulos y una colaboración eficiente entre los miembros del equipo de desarrollo. Entre las herramientas clave que hemos integrado en el proceso de desarrollo, destacan Docker, Git y un sistema de CI/CD automatizado. Estas herramientas, junto con las mejores prácticas de desarrollo ágil, nos permiten entregar características de alta calidad en plazos reducidos y mantener un código limpio y modular.
+Para alcanzar estos objetivos, hemos utilizado tecnologías modernas que permiten una integración fluida entre los diferentes módulos y una colaboración eficiente entre los miembros del equipo de desarrollo. Entre las herramientas clave que hemos integrado en el proceso de desarrollo, destacan Docker, Git y un sistema de CI/CD automatizado. Estas herramientas, junto con las mejores prácticas de desarrollo ágil, nos permiten entregar características de alta calidad en plazos reducidos y mantener un código limpio y modular.   
 
-Además, en este proyecto hemos adoptado un enfoque basado en contenedores y entornos virtuales para gestionar de manera eficiente las dependencias, bases de datos y otros componentes del sistema. Esto garantiza que el entorno de desarrollo y producción sea consistente y escalable. La integración continua se ha establecido para automatizar las pruebas y el despliegue de nuevas funcionalidades, lo que facilita un ciclo de desarrollo rápido y con menos riesgos. A continuación, se detallan las herramientas utilizadas.
+Además, en este proyecto hemos adoptado un enfoque basado en contenedores y entornos virtuales para gestionar de manera eficiente las dependencias, bases de datos y otros componentes del sistema. Esto garantiza que el entorno de desarrollo y producción sea consistente y escalable. La integración continua se ha establecido para automatizar las pruebas y el despliegue de nuevas funcionalidades, lo que facilita un ciclo de desarrollo rápido y con menos riesgos. A continuación, se detallan las herramientas utilizadas.   
 
 ### Entorno de Desarrollo Utilizado
 
-El sistema se ha desarrollado tomando como base un fork del proyecto UVLHub alojado en un repositorio independiente. Este repositorio ha permitido la gestión de las Work Items (WIs) y el desarrollo controlado de nuevas funcionalidades.
+El sistema se ha desarrollado tomando como base un fork del proyecto UVLHub alojado en un repositorio independiente. Este repositorio ha permitido la gestión de las Work Items (WIs) y el desarrollo controlado de nuevas funcionalidades.   
 Herramientas Principales y Versiones Usadas:
 
 |   Herramienta  |                       Descripción                       |
@@ -351,49 +346,49 @@ Herramientas Principales y Versiones Usadas:
 ### Instalación del Sistema
 
 A continuación, se detallan los pasos a seguir para configurar y ejecutar el sistema tanto en un entorno local como en los subsistemas relacionado.
-En este proyecto, hemos utilizado Visual Studio Code (como el entorno de desarrollo principal. Visual Studio Code es un editor de código fuente ligero y potente que ofrece soporte para una gran variedad de lenguajes y herramientas, lo que facilita la integración con otras tecnologías y flujos de trabajo, como Git, Docker y herramientas de CI/CD.
+En este proyecto, hemos utilizado Visual Studio Code (como el entorno de desarrollo principal. Visual Studio Code es un editor de código fuente ligero y potente que ofrece soporte para una gran variedad de lenguajes y herramientas, lo que facilita la integración con otras tecnologías y flujos de trabajo, como Git, Docker y herramientas de CI/CD.   
 VSCode se ha configurado con varias extensiones y características clave que han optimizado el flujo de trabajo del equipo de desarrollo, tales como:
 Extensiones de Python: Para facilitar la escritura, depuración y ejecución de scripts Python( como Docker, Flake8…).
-Git y GitHub: Facilita el uso de servicios como Git y GitHub para gestionar el control de versiones de manera eficiente, realizar commits, pull requests y gestionar ramas.
+Git y GitHub: Facilita el uso de servicios como Git y GitHub para gestionar el control de versiones de manera eficiente, realizar commits, pull requests y gestionar ramas.   
 
 
 
 #### Requisitos Previos
 
-Asegúrate de contar con las siguientes herramientas instaladas en tu sistema:
-Git: Para clonar y gestionar el repositorio.
-Docker: Para ejecutar el sistema en contenedores.
-Python : Necesario para ejecutar el entorno Flask.
-Vagrant: Para configurar el entorno virtualizado.
-Render: Plataforma configurada previamente para despliegue en la nube.
+Asegúrate de contar con las siguientes herramientas instaladas en tu sistema:   
+Git: Para clonar y gestionar el repositorio.   
+Docker: Para ejecutar el sistema en contenedores.   
+Python : Necesario para ejecutar el entorno Flask.   
+Vagrant: Para configurar el entorno virtualizado.   
+Render: Plataforma configurada previamente para despliegue en la nube.   
 
 ### Integración Continua y Despliegue Continuo (CI/CD)
 
-Se ha implementado un pipeline automatizado que asegura la calidad del código, el testeo y el despliegue eficiente del sistema. El flujo de trabajo incluye los siguientes pasos:
+Se ha implementado un pipeline automatizado que asegura la calidad del código, el testeo y el despliegue eficiente del sistema. El flujo de trabajo incluye los siguientes pasos:   
 Commit Validator:
-Verificación automática de los commits para asegurar el cumplimiento de las convenciones de mensajes y calidad.
+Verificación automática de los commits para asegurar el cumplimiento de las convenciones de mensajes y calidad.   
 Lint:
-Uso de herramientas como flake8 y black para análisis estático y formateo automático del código.
+Uso de herramientas como flake8 y black para análisis estático y formateo automático del código.   
 Codacy:
-Análisis automático del código fuente para identificar errores, problemas de seguridad y estándares de calidad.
+Análisis automático del código fuente para identificar errores, problemas de seguridad y estándares de calidad.   
 Run Tests:
-Ejecución de pruebas unitarias y de integración con herramientas como pytest. Los tests se ejecutan automáticamente en cada push o pull request.
+Ejecución de pruebas unitarias y de integración con herramientas como pytest. Los tests se ejecutan automáticamente en cada push o pull request.   
 PR Agent Approval:
-Revisión automatizada de pull requests mediante agentes que verifican las pruebas y el análisis de calidad.
+Revisión automatizada de pull requests mediante agentes que verifican las pruebas y el análisis de calidad.   
 Publicar Imágenes Docker:
-Se generan imágenes Docker a partir del código validado y se publican automáticamente en Docker Hub.
+Se generan imágenes Docker a partir del código validado y se publican automáticamente en Docker Hub.   
 Despliegue en Render:
-Automatización del despliegue en la plataforma Render, asegurando alta disponibilidad y accesibilidad.
+Automatización del despliegue en la plataforma Render, asegurando alta disponibilidad y accesibilidad.   
 Despliegue con Vagrant:
-Para entornos locales o de pruebas, se automatiza el despliegue usando Vagrant.
+Para entornos locales o de pruebas, se automatiza el despliegue usando Vagrant.   
 
 ### Subsystems Relacionados
 
-El sistema interactúa con los siguientes subsistemas:
-Base de datos: MariaDB configurada para almacenar la información necesaria.
-Docker Hub: Almacenamiento de imágenes del sistema para facilitar el despliegue.
-Render: Plataforma para despliegue continuo en producción.
-Codacy: Servicio externo para análisis y reporte de la calidad del código.
-La configuración del entorno, la automatización con CI/CD y el uso de herramientas modernas como Docker y Vagrant aseguran que el sistema sea escalable, fácil de instalar y mantener. La documentación clara y los procesos definidos facilitan la incorporación de nuevos desarrolladores y la expansión del proyecto.
+El sistema interactúa con los siguientes subsistemas:   
+Base de datos: MariaDB configurada para almacenar la información necesaria.   
+Docker Hub: Almacenamiento de imágenes del sistema para facilitar el despliegue.   
+Render: Plataforma para despliegue continuo en producción.   
+Codacy: Servicio externo para análisis y reporte de la calidad del código.   
+La configuración del entorno, la automatización con CI/CD y el uso de herramientas modernas como Docker y Vagrant aseguran que el sistema sea escalable, fácil de instalar y mantener. La documentación clara y los procesos definidos facilitan la incorporación de nuevos desarrolladores y la expansión del proyecto.   
 
 
