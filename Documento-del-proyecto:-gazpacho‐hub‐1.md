@@ -3,11 +3,11 @@ Grupo 1
 Curso escolar: 2024/2025  
 Asignatura: Evolución y gestión de la configuración  
 ## Miembros del grupo:
-Abouri, Mohamed
+Abouri, Mohamed   
 Cabello Ranea, Rafael  
-Calderón Rodríguez, Francisco Javier
-González Lucena, Juan Antonio
-Ramírez Lara, Iván
+Calderón Rodríguez, Francisco Javier   
+González Lucena, Juan Antonio   
+Ramírez Lara, Iván   
 ## Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues |     Work Item     |
 |:------------------:|:-----:|:-------:|:---:|:----:|:------:|:-----------------:|
@@ -169,21 +169,21 @@ Esta funcionalidad permite crear una comunidad a la que podrán unirse otros usu
   
 **Flujo del proceso (Creación/Unión):**
 
-El usuario accede con su cuenta.
-En la opción "Explore Communities" se observa qué comunidades han sido creadas.
-El usuario pulsa el botón "Create New Community" para crear una nueva comunidad, o el nombre de una previamente creada.
-En caso de una ya creada, pulsa entonces el botón "Join Community" para unirse o "Leave Community" para abandonarla.
-En caso de una nueva, se habrá de introducir Nombre, Descripción y Tipo de Comunidad, y pulsar "Save Community".
+El usuario accede con su cuenta.   
+En la opción "Explore Communities" se observa qué comunidades han sido creadas.   
+El usuario pulsa el botón "Create New Community" para crear una nueva comunidad, o el nombre de una previamente creada.   
+En caso de una ya creada, pulsa entonces el botón "Join Community" para unirse o "Leave Community" para abandonarla.   
+En caso de una nueva, se habrá de introducir Nombre, Descripción y Tipo de Comunidad, y pulsar "Save Community".   
 
 
 **Flujo del proceso (Gestión):**
 
-El usuario accede con su cuenta.
-En la opción "My Communities" se observa de qué comunidades forma parte el usuario.
-Para gestionar la comunidad, el usuario dispone de tres botones: "Administrate Community", Administrar Comunidad; "Edit Community", Editar Comunidad; y "Delete Community", Eliminar Comunidad.
-Administar Comunidad nos permite eliminar miembros o hacerlos administradores.
-Editar Comunidad nos permite cambiar el nombre y la descripción de esta.
-Eliminar Comunidad nos permite eliminarla.
+El usuario accede con su cuenta.   
+En la opción "My Communities" se observa de qué comunidades forma parte el usuario.   
+Para gestionar la comunidad, el usuario dispone de tres botones: "Administrate Community", Administrar Comunidad; "Edit Community", Editar Comunidad; y "Delete Community", Eliminar Comunidad.   
+Administar Comunidad nos permite eliminar miembros o hacerlos administradores.   
+Editar Comunidad nos permite cambiar el nombre y la descripción de esta.   
+Eliminar Comunidad nos permite eliminarla.   
 
 
 
@@ -193,10 +193,10 @@ La funcionalidad de filtrado avanzado permite a los usuarios ser más concretos 
 
 **Flujo del proceso:**
 
-El usuario accede con su cuenta.
-El usuario accede al menú "Explore".
-En las barras de búsqueda de la derecha, indica las opciones pertinentes de filtrado.
-La página se actualiza, filtrando la selección elegida por el usuario.
+El usuario accede con su cuenta.   
+El usuario accede al menú "Explore".   
+En las barras de búsqueda de la derecha, indica las opciones pertinentes de filtrado.   
+La página se actualiza, filtrando la selección elegida por el usuario.   
 
 
 
@@ -206,12 +206,12 @@ Para la funcionalidad de puntuar conjuntos de datos se implementará una serie d
 
 **Flujo del Proceso:**
 
-El usuario accede con su cuenta.
-En "Home" y "Explore", se observa la puntuación en cada Dataset.
-El usuario accede a la visualización de un Dataset (botón "view dataset").
-El usuario pulsa, de la selección de la derecha, la estrella de 1 a 5.
-El usuario pulsa el botón "Rate".
-La página se actualiza para visualizar la nueva media.
+El usuario accede con su cuenta.   
+En "Home" y "Explore", se observa la puntuación en cada Dataset.   
+El usuario accede a la visualización de un Dataset (botón "view dataset").   
+El usuario pulsa, de la selección de la derecha, la estrella de 1 a 5.   
+El usuario pulsa el botón "Rate".   
+La página se actualiza para visualizar la nueva media.   
 
 
 
@@ -220,10 +220,10 @@ La funcionalidad de descarga en diferentes formatos permite a los usuarios desca
 
 **Flujo del proceso:**
 
-El usuario busca un conjunto de datos concreto.
-El usuario accede a la visualización de un Dataset (botón "view dataset").
-El usuario pulsa el botón "Download in .xml", "Download in .yaml", ó "Download in .json".
-Se descarga un archivo comprimido que contiene el conjunto de datos en el formato indicado.
+El usuario busca un conjunto de datos concreto.   
+El usuario accede a la visualización de un Dataset (botón "view dataset").   
+El usuario pulsa el botón "Download in .xml", "Download in .yaml", ó "Download in .json".   
+Se descarga un archivo comprimido que contiene el conjunto de datos en el formato indicado.   
 
 
 
@@ -233,9 +233,9 @@ La funcionalidad de ver perfil de usuario permite al usuario observar qué conju
 
 **Flujo del Proceso:** 
 
-El usuario accede con su cuenta.
-El usuario accede a la opción "List of users".
-En pantalla podrá visualizar todos los usuarios del sistema y qué datasets o conjuntos de datos han subido a la plataforma.
+El usuario accede con su cuenta.   
+El usuario accede a la opción "List of users".   
+En pantalla podrá visualizar todos los usuarios del sistema y qué datasets o conjuntos de datos han subido a la plataforma.   
 
 
 ## Visión Global del Proceso de Desarrollo
